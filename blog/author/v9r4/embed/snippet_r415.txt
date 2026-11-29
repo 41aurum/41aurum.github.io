@@ -14,7 +14,7 @@
 @font-face{font-family:au9hh;font-weight:600;src:url(https://41aurum.github.io/blog/author/v9r4/embed/au9_hh600.woff2) format("woff2");font-display:swap}
 @font-face{font-family:au9nsk;src:url(https://41aurum.github.io/blog/author/v9r4/embed/au9_nsk.woff2) format("woff2");font-display:swap}
 .au9{--au9-dusk:#F4E2BE;--au9-ink:#14233F;font-family:au9hh,au9nsk,"Noto Serif KR",serif!important;line-height:1.4!important}
-.au9 .au9-stage{position:relative;width:100%;aspect-ratio:16/9;overflow:hidden;background:#141a22 url(https://41aurum.github.io/blog/author/v9r4/assets/sea_poster.jpg) center/cover no-repeat;border-radius:2px}
+.au9 .au9-stage{position:relative;width:100%;aspect-ratio:16/9;overflow:hidden;background:#141a22 url(https://41aurum.github.io/blog/author/v9r4/assets/sea_poster_nl.jpg) center/cover no-repeat;border-radius:2px}
 .au9 .au9-stage video,.au9 .au9-stage iframe{position:absolute;inset:0;width:100%;height:100%;border:0;display:block;object-fit:cover;background:transparent}
 .au9 .au9-stage::after{content:"";position:absolute;inset:0;background:rgba(12,16,22,.16);pointer-events:none;transition:opacity .6s}
 .au9.is-open .au9-stage::after,.au9.is-open .au9-cap{opacity:0;pointer-events:none}
@@ -25,19 +25,22 @@
 .au9 a.au9-btn,.au9 button.au9-btn{display:inline-flex!important;align-items:center;gap:9px;min-height:44px;padding:0 22px;border:1px solid var(--au9-dusk)!important;border-radius:3px;background:var(--au9-dusk)!important;color:var(--au9-ink)!important;font:600 16px/1 au9hh,"Noto Serif KR",serif!important;text-decoration:none!important;text-shadow:none!important;box-shadow:0 2px 14px rgba(8,10,14,.28);cursor:pointer;transition:background .2s,transform .2s}
 .au9 a.au9-btn:hover,.au9 button.au9-btn:hover{background:#EBD3A3!important;transform:translateY(-1px)}
 .au9 a.au9-btn:focus-visible,.au9 button.au9-btn:focus-visible{outline:2px solid var(--au9-dusk);outline-offset:3px}
-.au9 .au9-btn svg{width:18px;height:18px;flex:none}
+.au9 .au9-btn .au9-ico{display:inline-block;width:18px;height:18px;flex:none;background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%2314233F%22%20stroke-width%3D%221.6%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12%206.5C10%205%207%204.5%203.5%205v13c3.5-.5%206.5%200%208.5%201.5%202-1.5%205-2%208.5-1.5V5C17%204.5%2014%205%2012%206.5z%22/%3E%3Cpath%20d%3D%22M12%206.5v13%22/%3E%3C/svg%3E") center/contain no-repeat}
+.au9 .au9-logo{position:absolute;top:3.2%;right:3.2%;width:5.4%;max-width:104px;min-width:34px;height:auto;opacity:.82;z-index:1;pointer-events:none;transition:opacity .6s}
+.au9.is-open .au9-logo{opacity:0}
+@media (max-width:600px){.au9 .au9-logo{width:11%;top:3.5%;right:4%}}
 .au9 .au9-bar{display:none;justify-content:flex-end;gap:10px;margin-top:10px}
 .au9.is-open .au9-bar{display:flex}
 .au9 .au9-bar .au9-btn{min-height:40px;padding:0 16px;font-size:14px!important;background:transparent!important;color:var(--au9-ink)!important;border-color:rgba(20,35,63,.55)!important;box-shadow:none}
 .au9 .au9-bar .au9-btn:hover{background:rgba(244,226,190,.55)!important}
-.au9.is-open .au9-stage{aspect-ratio:4/5;max-height:92vh;background-image:url(https://41aurum.github.io/blog/author/v9r4/assets/sea_portrait_poster.jpg)}
+.au9.is-open .au9-stage{aspect-ratio:4/5;max-height:92vh;background-image:url(https://41aurum.github.io/blog/author/v9r4/assets/sea_portrait_poster_nl.jpg)}
 .au9 .au9-stage iframe{opacity:0;transition:opacity .7s}
 .au9 .au9-stage iframe.on{opacity:1}
 .au9 .au9-note:empty{display:none}
 .au9 .au9-note{margin:10px 2px 0!important;font-size:14px!important;line-height:1.6!important;color:#9A7B55!important;text-align:right;letter-spacing:.01em}
 @media (max-width:600px){.au9 .au9-note{text-align:center}}
 @media (max-width:600px){
- .au9 .au9-stage{aspect-ratio:4/5;background-image:url(https://41aurum.github.io/blog/author/v9r4/assets/sea_portrait_poster.jpg);background-position:50% 12%}
+ .au9 .au9-stage{aspect-ratio:4/5;background-image:url(https://41aurum.github.io/blog/author/v9r4/assets/sea_portrait_poster_nl.jpg);background-position:50% 12%}
  .au9 .au9-stage video{object-position:50% 12%}
  .au9 .au9-cap{left:6%;right:6%;bottom:6%;text-align:center}
  .au9 .au9-title{font-size:24px!important}
@@ -61,7 +64,7 @@
 <span class="au9-kick">작가 소개 · 이 이야기를 책으로</span>
 <span class="au9-title">캠스베이 언덕에서</span>
 <span class="au9-sub">시차 時差 · 160여 년 뒤의 관객</span>
-<a class="au9-btn au9-open" href="https://41aurum.github.io/blog/author/v9r4/index.html?v=r415" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6.5C10 5 7 4.5 3.5 5v13c3.5-.5 6.5 0 8.5 1.5 2-1.5 5-2 8.5-1.5V5C17 4.5 14 5 12 6.5z"/><path d="M12 6.5v13"/></svg><span>책 펼쳐 보기</span></a>
+<a class="au9-btn au9-open" href="https://41aurum.github.io/blog/author/v9r4/index.html?v=r415" target="_blank" rel="noopener"><span class="au9-ico" aria-hidden="true"></span><span>책 펼쳐 보기</span></a>
 </div>
 </div>
 <div class="au9-bar">
@@ -76,6 +79,7 @@
   root.setAttribute('data-au9-ready','1');
   var BASE=root.getAttribute('data-base');
   var stage=root.querySelector('.au9-stage');
+  (function(){ var lg=document.createElement('img'); lg.className='au9-logo'; lg.alt='AURUM'; lg.src=BASE+'assets/logo_aurum.svg'; stage.appendChild(lg); })();   /* B1 워터마크: 공식 남색 열린 고리, 포스터·바다 영상 위 오른쪽 위 */
   var mqNarrow=window.matchMedia('(max-width:600px)');
   var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var save=navigator.connection&&navigator.connection.saveData;     /* 데이터 절약 모드: 영상도 미리 받지 않음(포스터·버튼만) */
