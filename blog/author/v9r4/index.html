@@ -47,7 +47,7 @@ canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
 #pgBtns button:disabled{opacity:.35}
 #pgBtns button:focus-visible{outline:2px solid rgba(244,226,196,.9);outline-offset:3px}
 @media (max-width:600px){#pgBtns{right:auto;left:50%;transform:translateX(-50%);gap:28px;bottom:max(3vh,calc(env(safe-area-inset-bottom) + 12px))}#pgBtns button{width:60px;height:60px}}
-#auLogo{position:fixed;right:3.2%;top:3.2%;width:clamp(44px,5.4vw,104px);height:auto;opacity:.82;z-index:60;pointer-events:none}
+#auLogo{position:fixed;right:3.2%;top:3.2%;width:clamp(44px,5.4vw,104px);height:auto;opacity:.82;z-index:60;pointer-events:none;transition:top .35s ease-out,width .35s ease-out}
 </style>
 </head>
 <body>
@@ -135,6 +135,6 @@ document.querySelectorAll('#pgBtns button').forEach(b => { const d = b.dataset.d
   b.addEventListener('pointerdown', () => b.classList.add('down')); ['pointerup', 'pointerleave', 'pointercancel'].forEach(ev => b.addEventListener(ev, () => setTimeout(() => b.classList.remove('down'), 90)));
   b.addEventListener('click', e => { e.stopPropagation(); const n = document.querySelector(d > 0 ? '.nav.next' : '.nav.prev'); if (n) n.click(); }); });
 </script>
-<script src="assets/book.js?v=r415b"></script>
+<script src="assets/book.js?v=r416"></script>
 </body>
 </html>
