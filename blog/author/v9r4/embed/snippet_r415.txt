@@ -122,7 +122,12 @@
     frame=document.createElement('iframe');
     frame.src=BASE+'index.html?v=r415b'; frame.title='작가 소개 책 · 캠스베이 언덕에서';
     frame.setAttribute('allow','autoplay'); frame.setAttribute('loading','eager');
-    stage.appendChild(frame); root.classList.add('is-open'); setTimeout(function(){ var r=stage.getBoundingClientRect(); if(r.top<0||r.bottom>innerHeight){ try{ stage.scrollIntoView({behavior:'smooth',block:'center'}); }catch(_){ stage.scrollIntoView(); } } },60);   /* 열린 책(4:5)의 넘김 단추가 화면 아래로 잘리지 않게 */
+    stage.appendChild(frame); root.classList.add('is-open'); setTimeout(function(){ /* 열린 책(4:5)이 위 고정 차례 띠에 가리거나 넘김 단추가 화면 아래로 잘리지 않게 */
+      var top=0; try{ var x=stage.getBoundingClientRect().left+stage.clientWidth/2; document.elementsFromPoint(x,2).forEach(function(el){ var e=el; while(e&&e!==document.body){ var p=getComputedStyle(e).position; if(p==='fixed'||p==='sticky'){ top=Math.max(top,e.getBoundingClientRect().bottom); break; } e=e.parentElement; } }); }catch(_){}
+      top=Math.min(Math.max(top,0),innerHeight*0.3);
+      stage.style.setProperty('max-height',Math.round(innerHeight-top-16)+'px','important');
+      var r=stage.getBoundingClientRect(); if(r.top<top+4||r.bottom>innerHeight-4){ try{ window.scrollBy({top:r.top-top-8,behavior:'smooth'}); }catch(_){ window.scrollBy(0,r.top-top-8); } }
+    },60);
     frame.addEventListener('load',function(){ try{ frame.contentWindow.postMessage({au9:'sync',t:video?video.currentTime:0},'*'); frame.focus(); }catch(_){ } });
     /* 안전장치: 6초 안에 신호가 없으면(예: 오래된 브라우저) 그대로 보여 줌 */
     setTimeout(function(){ if(!swapped){ swapped=true; frame.className='on'; } },6000);
