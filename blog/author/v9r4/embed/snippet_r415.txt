@@ -1,0 +1,129 @@
+<!-- ===== 아우름 작가 소개 9판 r4.2 · 블로그 본문 삽입 (au9) — r4.2: 책 주소에 ?v=r42(새 책 코드·라이트맵을 브라우저가 옛 것으로 들고 있지 않게). 나머지는 r4.1과 같음 =====
+  넣는 법 (대표님 26-11-27 21:10 지시): 기존 '여기서 고른 한 점 01 · 캠스베이 언덕에서' 구획(div.ag-art.agx — 대표님 사진·글)은 한 글자도 지우거나 바꾸지 않는다.
+    이 덩어리 하나를 그 구획이 끝나는 </div> 바로 다음(이어지는 '기운 나무' 사진 쌍 앞)에 덧붙이기만 한다. 대체·삭제 없음.
+    이 덩어리의 스타일·스크립트는 .au9 안에서만 작동하며 본문의 다른 요소를 숨기거나 고치지 않는다.
+  자산 주소: 이 파일은 tools/make_snippet_r4.py 가 만든다. 주소를 바꿀 때는 make_snippet_r4.py 맨 위 BASE 한 줄만 고치고 다시 실행.
+  현재 자산 주소: https://41aurum.github.io/blog/author/v9r4/
+  동작: 포스터 → (보이면) 무음 반복 바다 영상 → '책 펼쳐 보기'
+        PC(마우스, 본문 폭 600px 이상) = 그 자리에서 책이 전체 화면으로 열림(Esc로 본문 16:9 자리로 돌아옴) + 전체 화면 / 새 창 / 닫기 버튼
+        휴대폰·태블릿·스크립트가 막힌 곳 = 같은 버튼이 책 페이지를 새 창으로 엶(세로는 한쪽 면씩)
+-->
+<div class="au9" data-base="https://41aurum.github.io/blog/author/v9r4/" style="position:relative;max-width:100%;margin:40px auto;">
+<style>
+@font-face{font-family:au9hh;font-weight:400;src:url(https://41aurum.github.io/blog/author/v9r4/embed/au9_hh400.woff2) format("woff2");font-display:swap}
+@font-face{font-family:au9hh;font-weight:600;src:url(https://41aurum.github.io/blog/author/v9r4/embed/au9_hh600.woff2) format("woff2");font-display:swap}
+@font-face{font-family:au9nsk;src:url(https://41aurum.github.io/blog/author/v9r4/embed/au9_nsk.woff2) format("woff2");font-display:swap}
+.au9{--au9-dusk:#F4E2BE;--au9-ink:#14233F;font-family:au9hh,au9nsk,"Noto Serif KR",serif!important;line-height:1.4!important}
+.au9 .au9-stage{position:relative;width:100%;aspect-ratio:16/9;overflow:hidden;background:#141a22 url(https://41aurum.github.io/blog/author/v9r4/assets/sea_poster.jpg) center/cover no-repeat;border-radius:2px}
+.au9 .au9-stage video,.au9 .au9-stage iframe{position:absolute;inset:0;width:100%;height:100%;border:0;display:block;object-fit:cover;background:transparent}
+.au9 .au9-stage::after{content:"";position:absolute;inset:0;background:rgba(12,16,22,.16);pointer-events:none;transition:opacity .6s}
+.au9.is-open .au9-stage::after,.au9.is-open .au9-cap{opacity:0;pointer-events:none}
+.au9 .au9-cap{position:absolute;right:4.2%;bottom:7.5%;z-index:2;text-align:right;color:var(--au9-dusk);text-shadow:0 1px 10px rgba(8,10,14,.6),0 0 2px rgba(8,10,14,.4);transition:opacity .6s}
+.au9 .au9-kick{display:block;font-size:14px!important;font-weight:400;letter-spacing:.02em;opacity:.92;margin:0 0 6px}
+.au9 .au9-title{display:block;font-size:30px!important;font-weight:600;letter-spacing:-.01em;margin:0 0 4px;line-height:1.2!important}
+.au9 .au9-sub{display:block;font-size:16px!important;font-weight:400;opacity:.9;margin:0 0 18px}
+.au9 a.au9-btn,.au9 button.au9-btn{display:inline-flex!important;align-items:center;gap:9px;min-height:44px;padding:0 22px;border:1px solid var(--au9-dusk)!important;border-radius:3px;background:var(--au9-dusk)!important;color:var(--au9-ink)!important;font:600 16px/1 au9hh,"Noto Serif KR",serif!important;text-decoration:none!important;text-shadow:none!important;box-shadow:0 2px 14px rgba(8,10,14,.28);cursor:pointer;transition:background .2s,transform .2s}
+.au9 a.au9-btn:hover,.au9 button.au9-btn:hover{background:#EBD3A3!important;transform:translateY(-1px)}
+.au9 a.au9-btn:focus-visible,.au9 button.au9-btn:focus-visible{outline:2px solid var(--au9-dusk);outline-offset:3px}
+.au9 .au9-btn svg{width:18px;height:18px;flex:none}
+.au9 .au9-bar{display:none;justify-content:flex-end;gap:10px;margin-top:10px}
+.au9.is-open .au9-bar{display:flex}
+.au9 .au9-bar .au9-btn{min-height:40px;padding:0 16px;font-size:14px!important;background:transparent!important;color:var(--au9-ink)!important;border-color:rgba(20,35,63,.55)!important;box-shadow:none}
+.au9 .au9-bar .au9-btn:hover{background:rgba(244,226,190,.55)!important}
+.au9.is-open .au9-stage{aspect-ratio:4/5;max-height:92vh;background-image:url(https://41aurum.github.io/blog/author/v9r4/assets/sea_portrait_poster.jpg)}
+.au9 .au9-stage iframe{opacity:0;transition:opacity .7s}
+.au9 .au9-stage iframe.on{opacity:1}
+.au9 .au9-note:empty{display:none}
+.au9 .au9-note{margin:10px 2px 0!important;font-size:14px!important;line-height:1.6!important;color:#9A7B55!important;text-align:right;letter-spacing:.01em}
+@media (max-width:600px){.au9 .au9-note{text-align:center}}
+@media (max-width:600px){
+ .au9 .au9-stage{aspect-ratio:4/5;background-image:url(https://41aurum.github.io/blog/author/v9r4/assets/sea_portrait_poster.jpg);background-position:50% 12%}
+ .au9 .au9-stage video{object-position:50% 12%}
+ .au9 .au9-cap{left:6%;right:6%;bottom:6%;text-align:center}
+ .au9 .au9-title{font-size:24px!important}
+ .au9 .au9-sub{font-size:15px!important;margin-bottom:14px}
+ .au9 .au9-kick{font-size:14px!important}
+}
+@media (prefers-reduced-motion:reduce){.au9 *{transition:none!important}}
+/* 스킨의 '본문 링크=버튼' 규칙(!important, 26-11-27 비공개 글 실측)보다 우선하도록 */
+.tt_article_useless_p_margin .au9 a.au9-btn:not(.z1):not(.z2):not(.z3):not(.z4):not(.z5),.tt_article_useless_p_margin .au9 button.au9-btn:not(.z1):not(.z2):not(.z3):not(.z4):not(.z5){background:var(--au9-dusk)!important;background-color:var(--au9-dusk)!important;color:var(--au9-ink)!important;border:1px solid var(--au9-dusk)!important;border-radius:3px!important;font-family:au9hh,"Noto Serif KR",serif!important;font-size:16px!important;font-weight:600!important;padding:0 22px!important;min-height:44px!important;text-decoration:none!important}
+.tt_article_useless_p_margin .au9 .au9-btn:not(.z1):not(.z2):not(.z3):not(.z4):not(.z5) span{font-family:au9hh,"Noto Serif KR",serif!important;font-size:16px!important;color:var(--au9-ink)!important}
+.tt_article_useless_p_margin .au9 .au9-bar .au9-btn:not(.z1):not(.z2):not(.z3):not(.z4):not(.z5){background:transparent!important;background-color:transparent!important;border-color:rgba(20,35,63,.55)!important;font-size:14px!important;min-height:40px!important;padding:0 16px!important}
+.tt_article_useless_p_margin .au9 p.au9-note:not(.z1):not(.z2):not(.z3):not(.z4):not(.z5){font-size:14px!important;color:#9A7B55!important;font-family:au9hh,"Noto Serif KR",serif!important}
+.tt_article_useless_p_margin .au9 .au9-cap span:not(.z1):not(.z2):not(.z3):not(.z4):not(.z5){font-family:au9hh,au9nsk,"Noto Serif KR",serif!important;color:var(--au9-dusk)!important}
+.tt_article_useless_p_margin .au9 .au9-cap .au9-kick:not(.z1):not(.z2):not(.z3):not(.z4):not(.z5){font-size:14px!important}
+.tt_article_useless_p_margin .au9 .au9-cap .au9-title:not(.z1):not(.z2):not(.z3):not(.z4):not(.z5){font-size:30px!important}
+.tt_article_useless_p_margin .au9 .au9-cap .au9-sub:not(.z1):not(.z2):not(.z3):not(.z4):not(.z5){font-size:16px!important}
+@media (max-width:600px){.tt_article_useless_p_margin .au9 .au9-cap .au9-title:not(.z1):not(.z2):not(.z3):not(.z4):not(.z5){font-size:24px!important}.tt_article_useless_p_margin .au9 .au9-cap .au9-sub:not(.z1):not(.z2):not(.z3):not(.z4):not(.z5){font-size:15px!important}}
+</style>
+<div class="au9-stage" role="group" aria-label="작가 소개 · 캠스베이 언덕에서">
+<div class="au9-cap">
+<span class="au9-kick">작가 소개 · 이 이야기를 책으로</span>
+<span class="au9-title">캠스베이 언덕에서</span>
+<span class="au9-sub">시차 時差 · 160여 년 뒤의 관객</span>
+<a class="au9-btn au9-open" href="https://41aurum.github.io/blog/author/v9r4/index.html?v=r415" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6.5C10 5 7 4.5 3.5 5v13c3.5-.5 6.5 0 8.5 1.5 2-1.5 5-2 8.5-1.5V5C17 4.5 14 5 12 6.5z"/><path d="M12 6.5v13"/></svg><span>책 펼쳐 보기</span></a>
+</div>
+</div>
+<div class="au9-bar">
+<a class="au9-btn au9-new" href="https://41aurum.github.io/blog/author/v9r4/index.html?v=r415" target="_blank" rel="noopener">새 탭에서 보기</a>
+</div>
+<p class="au9-note">움직이는 책이라 처음 열 때 약 26~32MB를 한 번에 받아 둬요 · 와이파이에서 더 편안합니다</p>
+<script>
+(function(){
+  var root=document.currentScript&&document.currentScript.parentNode;
+  if(!root||!root.classList||!root.classList.contains('au9')) root=document.querySelector('.au9:not([data-au9-ready])');
+  if(!root||root.getAttribute('data-au9-ready')) return;
+  root.setAttribute('data-au9-ready','1');
+  var BASE=root.getAttribute('data-base');
+  var stage=root.querySelector('.au9-stage');
+  var mqNarrow=window.matchMedia('(max-width:600px)');
+  var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var save=navigator.connection&&navigator.connection.saveData;     /* 데이터 절약 모드: 영상도 미리 받지 않음(포스터·버튼만) */
+  var video=null, frame=null, swapped=false;
+  function srcSet(){ return mqNarrow.matches?[['sea_portrait.mp4','video/mp4'],['sea_portrait.webm','video/webm']]:[['sea_1280.webm','video/webm'],['sea_1280.mp4','video/mp4']]; }   /* 폰: 작은 mp4(5.3MB) 먼저 */
+  function play(v){ if(!v) return; var p=v.play(); if(p&&p.catch)p.catch(function(){}); }
+  function makeVideo(){
+    if(reduce||save||video) return;
+    video=document.createElement('video');
+    video.muted=true; video.loop=true; video.playsInline=true; video.autoplay=true;
+    video.setAttribute('muted',''); video.setAttribute('playsinline',''); video.setAttribute('aria-hidden','true');
+    video.preload='auto';
+    var s=srcSet();
+    var a=document.createElement('source'); a.src=BASE+'assets/'+s[0][0]; a.type=s[0][1];
+    var b=document.createElement('source'); b.src=BASE+'assets/'+s[1][0]; b.type=s[1][1];
+    video.appendChild(a); video.appendChild(b);
+    video.style.opacity='0'; video.style.transition='opacity .8s';
+    video.addEventListener('playing',function(){ this.style.opacity='1'; });   /* r4.5·r4.7: 'playing'이 영상 제거(video=null) 뒤에 늦게 도착해도 오류 없음 — 이 영상 자신만 바꿈 */
+    stage.insertBefore(video,stage.firstChild);
+  }
+  function inView(on){ if(frame) return; if(on){ makeVideo(); play(video); } else if(video){ video.pause(); } }
+  if('IntersectionObserver' in window){
+    new IntersectionObserver(function(es){ es.forEach(function(e){ inView(e.isIntersecting); }); },{rootMargin:'200px 0px'}).observe(stage);
+  } else { inView(true); }
+  mqNarrow.addEventListener&&mqNarrow.addEventListener('change',function(){ if(video&&!frame){ video.remove(); video=null; inView(true);} });
+  /* 1초마다: 보이는데 멈춘 영상이면 다시 재생 */
+  var lastT=-1; setInterval(function(){ if(!video||frame&&swapped) return; if(video.currentTime===lastT) play(video); lastT=video.currentTime; },1000);
+  stage.addEventListener('pointerdown',function(){ play(video); });
+  function inlineOK(){ return stage.clientWidth>=600 && window.matchMedia('(pointer: fine)').matches; }
+  /* 책 안의 바다가 실제로 흐르기 시작한 뒤에만 본문 바다와 바꿔 끼움 — 그동안 본문 바다는 계속 흐름 */
+  window.addEventListener('message',function(e){
+    if(!frame||e.source!==frame.contentWindow||!e.data||e.data.au9!=='playing'||swapped) return;
+    swapped=true; frame.className='on';
+    setTimeout(function(){ if(video){ video.pause(); video.remove(); video=null; } },800);
+  });
+  root.querySelector('.au9-open').addEventListener('click',function(e){
+    if(!inlineOK()) return;               /* 휴대폰·태블릿: 새 탭(기본 동작) */
+    e.preventDefault(); if(frame) return;
+    play(video);
+    frame=document.createElement('iframe');
+    frame.src=BASE+'index.html?v=r415'; frame.title='작가 소개 책 · 캠스베이 언덕에서';
+    frame.setAttribute('allow','autoplay'); frame.setAttribute('loading','eager');
+    stage.appendChild(frame); root.classList.add('is-open');
+    frame.addEventListener('load',function(){ try{ frame.contentWindow.postMessage({au9:'sync',t:video?video.currentTime:0},'*'); frame.focus(); }catch(_){ } });
+    /* 안전장치: 6초 안에 신호가 없으면(예: 오래된 브라우저) 그대로 보여 줌 */
+    setTimeout(function(){ if(!swapped){ swapped=true; frame.className='on'; } },6000);
+  });
+})();
+</script>
+</div>
+<!-- ===== /au9 ===== -->
