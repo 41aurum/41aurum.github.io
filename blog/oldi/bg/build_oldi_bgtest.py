@@ -7,9 +7,9 @@ P='html:not(#z1):not(#z2):not(#z3)'
 css=f'''<style>/*oldibg1130*/
 {P}:has(.ag-c-oldie),{P} body:has(.ag-c-oldie),{P} #wrap:has(.ag-c-oldie),{P} .wrap-right:has(.ag-c-oldie){{background-color:#8C9CB8!important;background-image:url({CDN}ob_1440.webp)!important;background-image:image-set(url({CDN}ob_1440.webp) 1x,url({CDN}ob_2200.webp) 2x)!important;background-size:1314px auto!important;background-repeat:repeat!important;background-position:center top!important}}
 @media (max-width:767px){{{P}:has(.ag-c-oldie),{P} body:has(.ag-c-oldie),{P} #wrap:has(.ag-c-oldie),{P} .wrap-right:has(.ag-c-oldie){{background-size:1004px auto!important;background-image:url({CDN}ob_2200.webp)!important}}}}
-{P} body #container:has(.ag-c-oldie),{P} body .main:has(.ag-c-oldie),{P} body .area-main:has(.ag-c-oldie),{P} body .area-view:has(.ag-c-oldie),{P} body .article-view:has(.ag-c-oldie){{background:transparent!important}}
+{P} body #container:has(.ag-c-oldie),{P} body .main:has(.ag-c-oldie),{P} body .area-main:has(.ag-c-oldie),{P} body .area-view:has(.ag-c-oldie),{P} body .article-view:has(.ag-c-oldie),{P} body #mainContent:has(.ag-c-oldie),{P} body .main-content:has(.ag-c-oldie){{background:transparent!important}}
 {P} body .ag-c-oldie.ag-c-oldie.ag-c-oldie{{background-color:rgba(255,255,255,.88)!important;background-image:none!important}}
-{P} body .ag-c-oldie .ag-toc.ag-toc{{background:rgba(255,255,255,.88)!important;padding:12px 10px!important;border-radius:6px!important}}
+@media (min-width:768px){{{P} body .ag-c-oldie .ag-toc.ag-toc{{background:rgba(255,255,255,.88)!important;padding:12px 10px!important;border-radius:6px!important}}}}
 </style>'''
 js="<script>/*oldibg1130js*/(function(){function fx(){var a=document.querySelector('.ag-c-oldie');if(a){a.style.setProperty('background-color','rgba(255,255,255,.88)','important');}}fx();document.addEventListener('DOMContentLoaded',fx);window.addEventListener('load',function(){fx();setTimeout(fx,600);setTimeout(fx,2000);});})();</script>"
 t=b.rstrip(); assert t.endswith('</div>')
