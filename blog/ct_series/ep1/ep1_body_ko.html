@@ -662,4 +662,8 @@ html:not(#z1):not(#z2) body #agcpt#agcpt figure.ph::after{display:none!important
 #agcpt .ep-next .ep-soon{font-size:14px;padding:4px 10px;border:1px solid #8A96A0;white-space:nowrap}
 @media (max-width:767px){#agcpt .ep-row{grid-template-columns:repeat(3,1fr)}#agcpt .ep-c{min-height:0}#agcpt .ep-c .ep-t{display:none}#agcpt .ep-tease{font-size:18px!important}}
 </style>
+<script>/*ctser1130js*/(function(){function fx(){var a=document.getElementById('agcpt');if(a){a.style.setProperty('background','rgba(255,255,255,.88)','important');}
+var q=document.querySelectorAll('#agcpt .ep-ser span,#agcpt .ep-end span,#agcpt .ep-end p');for(var i=0;i<q.length;i++){var e=q[i];e.style.removeProperty('color');if(e.tagName==='SPAN'){var big=e.classList.contains('ep-n')||e.parentNode.classList.contains('ep-h')&&e.tagName==='B';e.style.setProperty('font-size',e.classList.contains('ep-n')?'20px':(e.classList.contains('ep-nb')?'16px':'14px'),'important');}}}
+fx();document.addEventListener('DOMContentLoaded',fx);window.addEventListener('load',function(){fx();setTimeout(fx,600);setTimeout(fx,2000);});
+if(window.MutationObserver){var mo=new MutationObserver(function(ms){mo.disconnect();fx();setTimeout(function(){mo.observe(document.body,{subtree:true,attributes:true,attributeFilter:['style']});},0);});mo.observe(document.body,{subtree:true,attributes:true,attributeFilter:['style']});setTimeout(function(){mo.disconnect();},20000);}})();</script>
 </div>
