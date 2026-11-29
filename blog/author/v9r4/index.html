@@ -135,6 +135,6 @@ document.querySelectorAll('#pgBtns button').forEach(b => { const d = b.dataset.d
   b.addEventListener('pointerdown', () => b.classList.add('down')); ['pointerup', 'pointerleave', 'pointercancel'].forEach(ev => b.addEventListener(ev, () => setTimeout(() => b.classList.remove('down'), 90)));
   b.addEventListener('click', e => { e.stopPropagation(); const n = document.querySelector(d > 0 ? '.nav.next' : '.nav.prev'); if (n) n.click(); }); });
 </script>
-<script src="assets/book.js?v=r415"></script>
+<script src="assets/book.js?v=r415b"></script>
 </body>
 </html>
