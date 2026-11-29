@@ -1,0 +1,612 @@
+<div class="ag-c-oldie">
+<style>
+body:has(.ag-c-oldie),#wrap:has(.ag-c-oldie),#container:has(.ag-c-oldie),.main:has(.ag-c-oldie),.area-main:has(.ag-c-oldie),.area-view:has(.ag-c-oldie){background:#F7F3EC!important}
+body:has(.ag-c-oldie) .article-header{display:none!important}
+.ag-discband{font-size:13px!important;line-height:1.6;color:#555;background:#fff;border:1px solid #e3ddd2;border-radius:8px;padding:10px 16px;margin:0 0 14px;text-align:center}
+.ag-discimg{display:none!important}
+.main:has(.ag-c-oldie),#container:has(.ag-c-oldie),.area-main:has(.ag-c-oldie),.area-view:has(.ag-c-oldie),.article-view:has(.ag-c-oldie){padding-top:0!important;margin-top:0!important}
+.article-view:has(.ag-c-oldie){display:flex!important;flex-direction:column}
+.article-view:has(.ag-c-oldie)>*{order:1}
+.article-view:has(.ag-c-oldie)>ins.adsbygoogle,.article-view:has(.ag-c-oldie)>.revenue_unit_wrap{order:9}
+
+.main:has(.ag-c-oldie){display:block!important;max-width:1140px}
+.main:has(.ag-c-oldie) .area-main{width:100%!important;max-width:none!important;float:none!important}
+.main:has(.ag-c-oldie) .area-aside{width:100%!important;max-width:none!important;float:none!important;margin-top:120px;border-top:1px solid #e3ddd2;padding-top:40px}
+.area-view:has(.ag-c-oldie),.article-view:has(.ag-c-oldie),.contents_style:has(.ag-c-oldie){width:100%!important;max-width:none!important;background:transparent!important}
+.ag-c-oldie{--m:#2B4C9B;--s:#D9A92E;--n:#0F2236;--soft:#E9EEF7;color:#2b2b2b;font-family:"Noto Sans KR","Noto Sans JP",sans-serif;font-size:16px;line-height:2;letter-spacing:.4px;word-break:keep-all;max-width:1140px;margin:0 auto}
+.ag-c-oldie img{max-width:100%;height:auto}
+.ag-c-oldie figure{margin:0}
+.ag-c-oldie .ag-col{max-width:700px;margin:0 auto}
+.ag-pg{position:fixed;top:0;left:0;height:3px;width:0;background:#2B4C9B;z-index:9999}
+.ag-toc{position:fixed;right:22px;top:50%;transform:translateY(-50%);z-index:9998;display:flex;flex-direction:column;gap:14px}
+.ag-toc button{font-family:inherit;cursor:pointer;border:0!important;background:none!important;padding:0!important;border-radius:0!important;box-shadow:none!important;min-width:0!important;width:auto!important;height:auto!important;display:flex;align-items:center;gap:10px;justify-content:flex-end;text-decoration:none!important;font-size:12px;color:#8a8a8a!important;line-height:1.4}
+.ag-toc button label{opacity:0;transition:opacity .2s;cursor:pointer}.ag-toc button:hover label,.ag-toc button.on label{opacity:1}
+.ag-toc button i{width:9px;height:9px;border-radius:50%;border:1.5px solid #8a8a8a;display:block}
+.ag-toc button.on i{background:#2B4C9B;border-color:#2B4C9B}.ag-toc button.on{color:#2B4C9B!important}
+.ag-lang{display:flex;gap:8px;justify-content:center;padding:6px 0 0}
+.ag-lang a{box-shadow:none!important;font-size:13px;text-decoration:none!important;padding:7px 16px;border:1px solid #e3ddd2;border-radius:999px;background:#fff;color:#22252b!important;line-height:1.5}
+.ag-lang a.on{background:#22252b;color:#fff!important;border-color:#22252b}
+.ag-cover{display:grid;grid-template-columns:2fr 1fr;gap:24px;margin-top:22px;align-items:end}
+.ag-cover .ph img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.ag-kicker{font-size:12px;letter-spacing:2.4px;color:#2B4C9B;font-weight:600;display:block}
+.ag-cover h1{font-family:"Noto Serif KR","Noto Serif JP",serif;font-weight:400;font-size:42px;line-height:1.32;letter-spacing:-.4px;margin:14px 0 18px;color:#22252b;border:0;padding:0}
+.ag-cover .dek{font-size:16px;line-height:2;color:#555;margin:0}
+.ag-cover .meta{font-size:12px;color:#8a8a8a;margin-top:18px;letter-spacing:.6px}
+.ag-wave{display:block;height:22px;margin:8px 0 0;background:url("data:image/svg+xml,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%201200%2022'%20preserveAspectRatio%3D'none'%3E%3Cpath%20d%3D'M0%2011%20Q%2025%200%2050%2011%20T%20100%2011%20T%20150%2011%20T%20200%2011%20T%20250%2011%20T%20300%2011%20T%20350%2011%20T%20400%2011%20T%20450%2011%20T%20500%2011%20T%20550%2011%20T%20600%2011%20T%20650%2011%20T%20700%2011%20T%20750%2011%20T%20800%2011%20T%20850%2011%20T%20900%2011%20T%20950%2011%20T%201000%2011%20T%201050%2011%20T%201100%2011%20T%201150%2011%20T%201200%2011'%20fill%3D'none'%20stroke%3D'%232B4C9B'%20stroke-width%3D'1.6'%20vector-effect%3D'non-scaling-stroke'%2F%3E%3C%2Fsvg%3E") center/100% 100% no-repeat}
+.ag-sum{margin:40px auto 0;max-width:700px;border-top:1px solid #22252b;border-bottom:1px solid #e3ddd2;padding:22px 0}
+.ag-sum ol{margin:0;padding:0;list-style:none;counter-reset:s}
+.ag-sum li{counter-increment:s;display:grid;grid-template-columns:34px 1fr;font-size:16px;line-height:1.9;margin:4px 0}
+.ag-sum li::before{content:counter(s,decimal-leading-zero);font-family:"Noto Serif KR",serif;color:#2B4C9B}
+.ag-sum .date{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:14px;font-size:13px;color:#8a8a8a}
+.ag-sum .date b{color:#22252b;font-weight:500}
+.ag-chap{padding:120px 0 40px;max-width:700px;margin:0 auto}
+.ag-cap{width:58px;height:58px;background:center/contain no-repeat;display:flex;align-items:center;justify-content:center;margin-bottom:22px}
+.ag-cap{background-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%2060%2060'%3E%3Cpath%20fill%3D'%232B4C9B'%20d%3D'M30%202%20l3.1%204.2%204.9-1.9%201.2%205.1%205.2.1-.4%205.2%204.9%201.8-2.1%204.8%204%203.3-3.3%204%203.3%204-4%203.3%202.1%204.8-4.9%201.8.4%205.2-5.2.1-1.2%205.1-4.9-1.9L30%2058l-3.1-4.2-4.9%201.9-1.2-5.1-5.2-.1.4-5.2-4.9-1.8%202.1-4.8-4-3.3%203.3-4-3.3-4%204-3.3-2.1-4.8%204.9-1.8-.4-5.2%205.2-.1%201.2-5.1%204.9%201.9z'%2F%3E%3C%2Fsvg%3E")!important}.ag-night .ag-cap{background-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%2060%2060'%3E%3Cpath%20fill%3D'%23D9A92E'%20d%3D'M30%202%20l3.1%204.2%204.9-1.9%201.2%205.1%205.2.1-.4%205.2%204.9%201.8-2.1%204.8%204%203.3-3.3%204%203.3%204-4%203.3%202.1%204.8-4.9%201.8.4%205.2-5.2.1-1.2%205.1-4.9-1.9L30%2058l-3.1-4.2-4.9%201.9-1.2-5.1-5.2-.1.4-5.2-4.9-1.8%202.1-4.8-4-3.3%203.3-4-3.3-4%204-3.3-2.1-4.8%204.9-1.8-.4-5.2%205.2-.1%201.2-5.1%204.9%201.9z'%2F%3E%3C%2Fsvg%3E")!important}.ag-capn{color:#fff;line-height:1;font-family:"Noto Serif KR",serif;font-size:20px;font-weight:400}
+.ag-h2{font-family:"Noto Serif KR","Noto Serif JP",serif!important;font-weight:400!important;font-size:34px!important;line-height:1.4!important;margin:10px 0 0!important;color:#22252b;letter-spacing:-.3px;border:0!important;padding:0!important;background:none!important}
+.ag-body{max-width:700px;margin:0 auto}
+.ag-pull{max-width:820px;margin:72px auto;padding-left:28px;border-left:2px solid #D9A92E}
+.ag-pull q{font-family:"Noto Serif KR","Noto Serif JP",serif;font-size:28px;line-height:1.6;color:#22252b;quotes:none;display:block}
+.ag-pull cite{display:block;font-style:normal;font-size:13px;color:#8a8a8a;margin-top:14px}
+.ag-work{max-width:700px;margin:96px auto 0}
+.ag-workh{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px;margin:0 0 14px}
+.ag-workh .no{font-family:"Noto Serif KR",serif;font-size:44px;color:#2B4C9B;line-height:1}
+.ag-workh .ag-h3{margin:0!important;font-family:"Noto Serif KR","Noto Serif JP",serif!important;font-weight:400!important;font-size:24px!important;color:#22252b;border:0!important;padding:0!important;background:none!important}
+.ag-workh small{font-size:13px;color:#8a8a8a;letter-spacing:.6px}
+.ag-best{display:inline-block;font-size:12px;color:#2B4C9B;border:1px solid #2B4C9B;padding:2px 10px;border-radius:999px;margin-bottom:10px;line-height:1.6}
+.ag-strip{display:flex;flex-direction:column;align-items:center}
+.ag-strip .ag-workh{align-self:stretch}
+.ag-strip .ag-art{width:82%}.ag-strip .ag-pairw{width:62%}
+.ag-strip .g1{height:16px}.ag-strip .g2{height:64px}.ag-strip .g3{height:120px}
+.ag-say{font-family:"Noto Serif KR","Noto Serif JP",serif;font-size:18px;line-height:1.7;color:#22252b;text-align:center;max-width:460px;margin:0}
+.ag-capc{font-size:13px;line-height:1.7;color:#8a8a8a;text-align:center;margin:10px 0 0}
+.ag-duog{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:start}
+.ag-duo.ag-l .ag-duog{grid-template-columns:1.2fr .8fr}.ag-duo.ag-r .ag-duog{grid-template-columns:.8fr 1.2fr}
+.ag-wq{font-family:"Noto Serif KR","Noto Serif JP",serif;font-size:19px;line-height:1.8;color:#22252b;border-left:2px solid #D9A92E;padding:0 0 0 18px;margin:28px 0 8px;background:none}
+.ag-vid{text-align:center;margin-top:18px}
+.ag-vid a{display:inline-flex;align-items:center;gap:8px;text-decoration:none!important;font-size:14px;padding:10px 20px;border-radius:999px;background:#fff;color:#22252b!important;border:1px solid #22252b}
+.ag-breath{max-width:700px;margin:96px auto;padding:34px 24px;background:#E9EEF7;text-align:center}
+.ag-breath p{font-family:"Noto Serif KR","Noto Serif JP",serif;font-size:19px;line-height:1.8;color:#22252b;margin:0}
+.ag-dusk{position:relative;height:260px;background:#0F2236;margin:120px calc(50% - 50vw) 0;width:auto}
+.ag-dusk::before{content:"";position:absolute;top:-1px;left:0;right:0;height:60px;background:url("data:image/svg+xml,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%201200%2060'%20preserveAspectRatio%3D'none'%3E%3Cpath%20d%3D'M0%200%20H1200%20V22%20Q1140%2052%201080%2030%20T960%2030%20T840%2030%20T720%2030%20T600%2030%20T480%2030%20T360%2030%20T240%2030%20T120%2030%20T0%2030%20Z'%20fill%3D'%23F7F3EC'%2F%3E%3C%2Fsvg%3E") center/100% 100% no-repeat}
+.ag-duskl{text-align:center;font-family:"Noto Serif KR",serif;font-size:15px;color:#9aa8bb;padding-top:150px;letter-spacing:1px;margin:0}
+.ag-night{position:relative;background:#0F2236;color:#dfe5ee;padding:10px 0 120px;margin:0 calc(50% - 50vw)}
+.ag-night>*{max-width:700px;margin-left:auto;margin-right:auto}
+.ag-night .ag-chap{padding-top:20px}
+.ag-night .ag-h2,.ag-night .ag-workh .ag-h3,.ag-night .ag-say,.ag-night .ag-wq,.ag-night p{color:#fff}
+.ag-night .ag-capn{color:#0F2236!important}.ag-night .ag-capc{color:#8fa0b5}.ag-night .ag-work{margin-top:40px}
+.ag-c-oldie .ag-tail{max-width:700px;margin:0 auto}
+@media (max-width:1180px){.ag-toc{right:8px}}
+@media (max-width:820px){
+ .ag-cover{grid-template-columns:1fr}.ag-cover h1{font-size:30px}
+ .ag-chap{padding:88px 0 28px}.ag-h2{font-size:26px!important}
+ .ag-pull{margin:52px 0;padding-left:18px}.ag-pull q{font-size:21px}
+ .ag-duog,.ag-duo.ag-l .ag-duog,.ag-duo.ag-r .ag-duog{grid-template-columns:1fr 1fr;gap:10px}
+ .ag-strip .ag-art{width:100%}.ag-strip .ag-pairw{width:78%}
+ .ag-toc{right:auto;left:0;top:auto;bottom:0;transform:none;flex-direction:row;width:100%;justify-content:center;gap:0;background:rgba(247,243,236,.94);border-top:1px solid #e3ddd2;padding:8px 4px}
+ .ag-toc button{font-family:inherit;cursor:pointer;flex:1;justify-content:center;flex-direction:column;gap:3px;font-size:10.5px}.ag-toc button label{opacity:1}
+ .ag-dusk,.ag-night{margin-left:-20px;margin-right:-20px}
+ .ag-night>*{padding:0 20px}
+}
+@media (max-width:1024px){.ag-night::before{content:"";position:absolute;inset:0;background:#0F2236;z-index:-1}.ag-night{z-index:0}}
+.ag-sum li::before{content:""!important;width:5px;height:5px;border-radius:50%;background:#2b4c9b;margin:.85em 0 0 6px}
+/*hq_ico 11-23 empty-cap fix*/.ag-capn.ag-ic{width:27px!important;height:27px!important;font-size:0!important;line-height:0!important;color:transparent!important;background:center/contain no-repeat!important}.ag-capn.ag-ic-road{background-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%2024%2024'%20fill%3D'none'%20stroke%3D'%23FFFFFF'%20stroke-width%3D'1.7'%20stroke-linecap%3D'round'%20stroke-linejoin%3D'round'%3E%3Cpath%20d%3D'M12%2021s-6.2-5.7-6.2-11.2a6.2%206.2%200%200%201%2012.4%200C18.2%2015.3%2012%2021%2012%2021z'%2F%3E%3Ccircle%20cx%3D'12'%20cy%3D'9.8'%20r%3D'2.3'%2F%3E%3C%2Fsvg%3E")!important}.ag-night .ag-capn.ag-ic-road{background-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%2024%2024'%20fill%3D'none'%20stroke%3D'%230F2236'%20stroke-width%3D'1.7'%20stroke-linecap%3D'round'%20stroke-linejoin%3D'round'%3E%3Cpath%20d%3D'M12%2021s-6.2-5.7-6.2-11.2a6.2%206.2%200%200%201%2012.4%200C18.2%2015.3%2012%2021%2012%2021z'%2F%3E%3Ccircle%20cx%3D'12'%20cy%3D'9.8'%20r%3D'2.3'%2F%3E%3C%2Fsvg%3E")!important}.ag-capn.ag-ic-glass{background-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%2024%2024'%20fill%3D'none'%20stroke%3D'%23FFFFFF'%20stroke-width%3D'1.7'%20stroke-linecap%3D'round'%20stroke-linejoin%3D'round'%3E%3Cpath%20d%3D'M4.8%204.8h14.4L12%2012.8z'%2F%3E%3Cpath%20d%3D'M12%2012.8v6.4M8.4%2019.2h7.2M7.2%207.6h9.6'%2F%3E%3C%2Fsvg%3E")!important}.ag-night .ag-capn.ag-ic-glass{background-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%2024%2024'%20fill%3D'none'%20stroke%3D'%230F2236'%20stroke-width%3D'1.7'%20stroke-linecap%3D'round'%20stroke-linejoin%3D'round'%3E%3Cpath%20d%3D'M4.8%204.8h14.4L12%2012.8z'%2F%3E%3Cpath%20d%3D'M12%2012.8v6.4M8.4%2019.2h7.2M7.2%207.6h9.6'%2F%3E%3C%2Fsvg%3E")!important}.ag-capn.ag-ic-moon{background-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%2024%2024'%20fill%3D'none'%20stroke%3D'%23FFFFFF'%20stroke-width%3D'1.7'%20stroke-linecap%3D'round'%20stroke-linejoin%3D'round'%3E%3Cpath%20d%3D'M13.6%203.2a4.9%204.9%200%201%200%204.6%207.2%203.9%203.9%200%200%201-4.6-7.2z'%2F%3E%3Cpath%20d%3D'M3%2015.6c1.5-1.3%203-1.3%204.5%200s3%201.3%204.5%200%203-1.3%204.5%200%203%201.3%204.5%200M5.2%2019.6c1.2-1%202.5-1%203.7%200s2.5%201%203.7%200%202.5-1%203.7%200%202.5%201%203.7%200'%2F%3E%3C%2Fsvg%3E")!important}.ag-night .ag-capn.ag-ic-moon{background-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%2024%2024'%20fill%3D'none'%20stroke%3D'%230F2236'%20stroke-width%3D'1.7'%20stroke-linecap%3D'round'%20stroke-linejoin%3D'round'%3E%3Cpath%20d%3D'M13.6%203.2a4.9%204.9%200%201%200%204.6%207.2%203.9%203.9%200%200%201-4.6-7.2z'%2F%3E%3Cpath%20d%3D'M3%2015.6c1.5-1.3%203-1.3%204.5%200s3%201.3%204.5%200%203-1.3%204.5%200%203%201.3%204.5%200M5.2%2019.6c1.2-1%202.5-1%203.7%200s2.5%201%203.7%200%202.5-1%203.7%200%202.5%201%203.7%200'%2F%3E%3C%2Fsvg%3E")!important}.ag-capn.ag-ic-phones{background-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%2024%2024'%20fill%3D'none'%20stroke%3D'%23FFFFFF'%20stroke-width%3D'1.7'%20stroke-linecap%3D'round'%20stroke-linejoin%3D'round'%3E%3Cpath%20d%3D'M4.6%2015.4v-2.6a7.4%207.4%200%200%201%2014.8%200v2.6'%2F%3E%3Crect%20x%3D'3.8'%20y%3D'14'%20width%3D'3.8'%20height%3D'6.4'%20rx%3D'1.6'%2F%3E%3Crect%20x%3D'16.4'%20y%3D'14'%20width%3D'3.8'%20height%3D'6.4'%20rx%3D'1.6'%2F%3E%3C%2Fsvg%3E")!important}.ag-night .ag-capn.ag-ic-phones{background-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%2024%2024'%20fill%3D'none'%20stroke%3D'%230F2236'%20stroke-width%3D'1.7'%20stroke-linecap%3D'round'%20stroke-linejoin%3D'round'%3E%3Cpath%20d%3D'M4.6%2015.4v-2.6a7.4%207.4%200%200%201%2014.8%200v2.6'%2F%3E%3Crect%20x%3D'3.8'%20y%3D'14'%20width%3D'3.8'%20height%3D'6.4'%20rx%3D'1.6'%2F%3E%3Crect%20x%3D'16.4'%20y%3D'14'%20width%3D'3.8'%20height%3D'6.4'%20rx%3D'1.6'%2F%3E%3C%2Fsvg%3E")!important}.ag-steps b{display:inline-block;min-width:4.2em;color:#2b4c9b!important;font-weight:600!important;letter-spacing:.02em}
+/*hq_mob 11-23*/@media (max-width:600px){.ag-c-oldie .ag-dusk,.ag-c-oldie .ag-night{margin-left:calc(50% - 50vw)!important;margin-right:calc(50% - 50vw)!important}.ag-c-oldie a[style*="999px"]{white-space:normal!important;max-width:100%!important;box-sizing:border-box!important;flex-wrap:wrap!important;justify-content:center!important;text-align:center!important;overflow-wrap:anywhere}.ag-c-oldie span.au-nw.au-nw{display:inline-block!important;max-width:100%!important;white-space:normal!important}.ag-c-oldie .pg-yg-i{grid-template-columns:minmax(0,1fr)!important}.ag-c-oldie .pg-yg-i>*{min-width:0!important;max-width:100%!important;overflow-wrap:anywhere}.ag-c-oldie .ag-toc button{min-width:0!important}.ag-c-oldie .ag-toc button label{max-width:100%;text-align:center;overflow-wrap:anywhere;white-space:normal}}
+/*hq_fix 11-23 btn*/@media (max-width:600px){.ag-c-oldie.ag-c-oldie.ag-c-oldie a[style*="999px"][style][href]{flex-wrap:nowrap!important;justify-content:flex-start!important;text-align:left!important;line-height:1.4!important;gap:10px!important}}</style>
+<div id="agpg" class="ag-pg">&nbsp;</div>
+<nav id="agtoc" class="ag-toc"><button type="button" data-t="c0"><label>표지</label><i></i></button><button type="button" data-t="c1"><label>가는 길</label><i></i></button><button type="button" data-t="c2"><label>여섯 잔</label><i></i></button><button type="button" data-t="c3"><label>밤바다</label><i></i></button><button type="button" data-t="c4"><label>헤드폰 도슨트</label><i></i></button></nav>
+<section class="ag-discband">이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 숙소 버튼은 여기어때 제휴 링크로, 예약하시면 아우름41이 수수료를 받습니다.</section>
+<section class="ag-discimg"><figure class="imageblock alignCenter" data-ke-mobileStyle="widthOrigin" data-filename="26_1118_아우름41가이드_제휴표기_쿠팡_여기어때.png" data-origin-width="860" data-origin-height="224"><span data-url="https://blog.kakaocdn.net/dna/bSUPDN/dJMb99V8Zk1/AAAAAAAAAAAAAAAAAAAAAP_Yx7P1plNF50nRCceKZ8PymCxcahbWarbG82udpFo_/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=CNgMBFp8Ul7xfBs5SZTBGWBc4CY%3D" data-phocus="https://blog.kakaocdn.net/dna/bSUPDN/dJMb99V8Zk1/AAAAAAAAAAAAAAAAAAAAAP_Yx7P1plNF50nRCceKZ8PymCxcahbWarbG82udpFo_/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=CNgMBFp8Ul7xfBs5SZTBGWBc4CY%3D"><img src="https://blog.kakaocdn.net/dna/bSUPDN/dJMb99V8Zk1/AAAAAAAAAAAAAAAAAAAAAP_Yx7P1plNF50nRCceKZ8PymCxcahbWarbG82udpFo_/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=CNgMBFp8Ul7xfBs5SZTBGWBc4CY%3D" srcset="https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FbSUPDN%2FdJMb99V8Zk1%2FAAAAAAAAAAAAAAAAAAAAAP_Yx7P1plNF50nRCceKZ8PymCxcahbWarbG82udpFo_%2Fimg.png%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1796050799%26allow_ip%3D%26allow_referer%3D%26signature%3DCNgMBFp8Ul7xfBs5SZTBGWBc4CY%253D" onerror="this.onerror=null; this.src='//t1.daumcdn.net/tistory_admin/static/images/no-image-v1.png'; this.srcset='//t1.daumcdn.net/tistory_admin/static/images/no-image-v1.png';" alt="이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 숙소 버튼은 여기어때 제휴 링크로, 예약하시면 아우름41이 수수료를 받습니다." loading="lazy" width="860" height="224" data-filename="26_1118_아우름41가이드_제휴표기_쿠팡_여기어때.png" data-origin-width="860" data-origin-height="224"/></span></figure>
+</section>
+<nav class="ag-lang"><a class="on" href="https://aurum41.tistory.com/5">한국어</a><a class="" href="https://aurum41.tistory.com/6">English</a><a class="" href="https://aurum41.tistory.com/7">日本語</a></nav>
+<section id="c0" class="ag-cover">
+<div class="ph"><figure class="imageblock alignCenter" data-ke-mobileStyle="widthOrigin" data-filename="aurum41guide_oldiecola_02_wall.jpg" data-origin-width="1400" data-origin-height="952"><span data-url="https://blog.kakaocdn.net/dna/njtKu/dJMcai6yKkm/AAAAAAAAAAAAAAAAAAAAADTUCm4MVYDPGcMMijcewIGFajSkoAXG8alKU-1XDwCF/img.jpg?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=p9mnnGfP1kqv5huZI%2Bndp7IHs9s%3D" data-phocus="https://blog.kakaocdn.net/dna/njtKu/dJMcai6yKkm/AAAAAAAAAAAAAAAAAAAAADTUCm4MVYDPGcMMijcewIGFajSkoAXG8alKU-1XDwCF/img.jpg?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=p9mnnGfP1kqv5huZI%2Bndp7IHs9s%3D"><img src="https://blog.kakaocdn.net/dna/njtKu/dJMcai6yKkm/AAAAAAAAAAAAAAAAAAAAADTUCm4MVYDPGcMMijcewIGFajSkoAXG8alKU-1XDwCF/img.jpg?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=p9mnnGfP1kqv5huZI%2Bndp7IHs9s%3D" srcset="https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FnjtKu%2FdJMcai6yKkm%2FAAAAAAAAAAAAAAAAAAAAADTUCm4MVYDPGcMMijcewIGFajSkoAXG8alKU-1XDwCF%2Fimg.jpg%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1796050799%26allow_ip%3D%26allow_referer%3D%26signature%3Dp9mnnGfP1kqv5huZI%252Bndp7IHs9s%253D" onerror="this.onerror=null; this.src='//t1.daumcdn.net/tistory_admin/static/images/no-image-v1.png'; this.srcset='//t1.daumcdn.net/tistory_admin/static/images/no-image-v1.png';" loading="lazy" width="1400" height="952" data-filename="aurum41guide_oldiecola_02_wall.jpg" data-origin-width="1400" data-origin-height="952"/></span></figure>
+</div>
+<div class="tx"><span class="ag-kicker">대전 여행 &middot; 아우름 도슨트</span>
+<h1>그림 여섯 점,<br />음료 여섯 잔</h1>
+<p class="dek" data-ke-size="size16">성심당에서 5분. 작품 제목이 그대로 칵테일 이름이 되는, 대전 올디콜라의 양승진 「파도, 꽃」.</p>
+<div class="meta">글&middot;작품 양승진 &middot; 아우름41 가이드</div>
+</div>
+</section>
+<div class="ag-wave">&nbsp;</div>
+<section class="ag-sum">
+<ol style="list-style-type: decimal;" data-ke-list-type="decimal">
+<li>대전역에서 걸어서 10분대, 성심당 본점에서 5분. 기차 기다리는 한 시간을 위한 자리입니다.</li>
+<li>「파도, 꽃」 연작 여섯 점마다 같은 이름의 페어링 칵테일 한 잔. 대전, 올디콜라에서만 나옵니다.</li>
+<li>낮엔 콜라와 헤드폰 도슨트, 밤엔 「밤바다」 한 잔. 반나절과 1박 2일 동선을 함께 정리했습니다.</li>
+</ol>
+<div class="date"><span>전시 <b>2026.11.04 &ndash; 연장 운영 중</b></span><span>정보 확인일 <b>2026.11.17</b></span></div>
+</section>
+<div class="ag-body">
+<p class="pg-note" style="font-size: 12.5px; line-height: 1.6; color: #6b6e68; border-bottom: 1px solid #e4e5e0; padding: 4px 2px 10px; margin: 0 0 14px;" data-ke-size="size14">대전역에서 걸어서 닿는 올디콜라에서, 작가 양승진의 「파도, 꽃」 연작 여섯 점을 보며 작품을 해석한 칵테일 여섯 잔을 맛보는 코스입니다. 낮&middot;밤&middot;1박 2일 동선으로 정리했고, 작가가 직접 연 전시를 소개하는 글입니다. 음료 가격&middot;영업시간은 올디콜라 공식 안내 기준입니다.</p>
+<figure class="imageblock alignCenter" data-ke-mobileStyle="widthOrigin" data-filename="aurum41guide_oldiecola_01_poster_v6.jpg" data-origin-width="2560" data-origin-height="1810"><span data-url="https://blog.kakaocdn.net/dna/cPCRiH/dJMcaa1PKgr/AAAAAAAAAAAAAAAAAAAAAPw3mSbur7ZarQeonb9MPrGpHt66AhP1uf4Qz27yemth/img.jpg?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=ceg41gNVzkS9zIwM6ITuwY1uWuw%3D" data-phocus="https://blog.kakaocdn.net/dna/cPCRiH/dJMcaa1PKgr/AAAAAAAAAAAAAAAAAAAAAPw3mSbur7ZarQeonb9MPrGpHt66AhP1uf4Qz27yemth/img.jpg?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=ceg41gNVzkS9zIwM6ITuwY1uWuw%3D"><img src="https://blog.kakaocdn.net/dna/cPCRiH/dJMcaa1PKgr/AAAAAAAAAAAAAAAAAAAAAPw3mSbur7ZarQeonb9MPrGpHt66AhP1uf4Qz27yemth/img.jpg?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=ceg41gNVzkS9zIwM6ITuwY1uWuw%3D" srcset="https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FcPCRiH%2FdJMcaa1PKgr%2FAAAAAAAAAAAAAAAAAAAAAPw3mSbur7ZarQeonb9MPrGpHt66AhP1uf4Qz27yemth%2Fimg.jpg%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1796050799%26allow_ip%3D%26allow_referer%3D%26signature%3Dceg41gNVzkS9zIwM6ITuwY1uWuw%253D" onerror="this.onerror=null; this.src='//t1.daumcdn.net/tistory_admin/static/images/no-image-v1.png'; this.srcset='//t1.daumcdn.net/tistory_admin/static/images/no-image-v1.png';" loading="lazy" width="2560" height="1810" data-filename="aurum41guide_oldiecola_01_poster_v6.jpg" data-origin-width="2560" data-origin-height="1810"/></span></figure>
+
+<div class="pg-meta">
+<p class="m1" data-ke-size="size14"><i>아우름41 가이드 &middot; 대전 원도심</i><b>반나절 &middot; 1박 2일 &middot; 전시</b><span>전시 2026.11.04 &ndash;</span><span class="m-chk">정보 확인 2026.11.17</span></p>
+<p class="m2" data-ke-size="size16"><span>대전역</span><span class="ar">&rarr;</span><span>성심당 본점</span><span class="ar">&rarr;</span><span>올디콜라</span><span class="ar">&rarr;</span><span>대전역</span></p>
+<p class="au-hello" style="font-size: 16px!important; line-height: 30px!important; font-weight: 400!important; margin: 36px auto!important;" data-ke-size="size16">생각을 연출하는 작가 양승진입니다. 이번엔 제 그림 여섯 점이 걸린 대전 올디콜라로 모시겠습니다.</p>
+<p class="m3" data-ke-size="size16"><b>그림 여섯 점, 음료 여섯 잔.</b> 작품 제목이 그대로 음료 이름이 되는 전시입니다.</p>
+<p class="m4" data-ke-size="size14">원래는 인스타그램 포스터로 알린 <b>11월 8일까지만</b> 열 계획이었는데, 호응이 좋아 <b>지금 연장 전시 중</b>입니다. 종료일이 정해지면 이 글에 바로 적겠습니다. 마지막 날이 궁금하면 올디콜라에 직접 물어보는 게 제일 빠릅니다.</p>
+<p style="text-align: center;" data-ke-size="size16"><a style="display: inline-block; margin: 4px; padding: 11px 20px; border-radius: 999px; background: #ffffff; color: #1f2a44; font-weight: bold; font-size: 15px; border: 1.5px solid #1f2a44; text-decoration: none;" href="https://www.instagram.com/oldiecola/" target="_blank" rel="noopener">📷 올디콜라 인스타그램 DM으로 물어보기</a></p>
+</div>
+<div class="pg-say">
+<div class="b">
+<p class="t" data-ke-size="size16">기차 시간이 애매하게 남았다면, 대전에서 제일 <b>맛있게 시간 보내는 법</b>은 한 잔 거리에 있습니다.</p>
+</div>
+</div>
+<div style="margin: 26px 0; padding: 22px 20px 18px; border: 1px solid #e3ddd0; border-radius: 18px; background: #ffffff;">
+<p style="margin: 0 0 4px; font-size: 12px; letter-spacing: .08em; color: #8a7a62;" data-ke-size="size14">EXHIBITION TICKET &middot; 전시 안내</p>
+<p style="margin: 0 0 14px; font-size: 22px; font-weight: bold; color: #1f2a44;" data-ke-size="size20">「파도, 꽃」 &middot; 양승진 개인전</p>
+<p style="margin: 0 0 8px; font-size: 15px; line-height: 1.7; color: #333;" data-ke-size="size16"><b>기간</b>&nbsp;&nbsp;2026.11.04(수) &ndash; <b>연장 운영 중</b></p>
+<p style="margin: 0 0 8px; font-size: 15px; line-height: 1.7; color: #333;" data-ke-size="size16"><b>장소</b>&nbsp;&nbsp;올디콜라 OLDIE COLA &middot; 대전 중구 은행동</p>
+<p style="margin: 0 0 8px; font-size: 15px; line-height: 1.7; color: #333;" data-ke-size="size16"><b>영업</b>&nbsp;&nbsp;평일 15:00 &ndash; 01:00 &middot; 주말 13:00 &ndash; 01:00 &middot; <b>월&middot;화 휴무</b></p>
+<p style="margin: 0 0 8px; font-size: 15px; line-height: 1.7; color: #333;" data-ke-size="size16"><b>페어링</b>&nbsp;&nbsp;알코올 12,000원 &middot; 논알코올 10,000원 (전 메뉴 동일)</p>
+<p style="margin: 0 0 14px; font-size: 15px; line-height: 1.7; color: #333;" data-ke-size="size16"><b>관람</b>&nbsp;&nbsp;작품 옆 QR &middot; 헤드폰으로 작가 오디오 해설</p>
+<div class="pg-addr" style="margin: 0 0 14px; padding: 12px 14px; border-radius: 12px; background: #f7f3ec; font-size: 13px; line-height: 1.75; color: #4a4036;">
+<p style="margin: 0;" data-ke-size="size14">🇰🇷 대전 중구 대전천서로 447 1층 118호 (건물 오른쪽 골목 안)</p>
+<p style="margin: 0;" data-ke-size="size14">🇺🇸 1F #118, 447 Daejeoncheonseo-ro, Jung-gu, Daejeon</p>
+<p style="margin: 0;" data-ke-size="size14">🇯🇵 大田広域市 中区 大田川西路 447 1階 118号</p>
+<p style="margin: 0;" data-ke-size="size14">🇨🇳 大田广域市 中区 大田川西路 447 1层 118号</p>
+</div>
+<p style="margin: 0; text-align: center;" data-ke-size="size16"><a style="display: inline-block; margin: 4px; padding: 11px 20px; border-radius: 999px; background: #1f2a44; color: #ffffff; font-weight: bold; font-size: 15px; text-decoration: none;" href="https://place.map.kakao.com/1491856801" target="_blank" rel="noopener">카카오맵에서 길찾기 &rarr;</a><a style="display: inline-block; margin: 4px; padding: 11px 20px; border-radius: 999px; background: #ffffff; color: #1f2a44; font-weight: bold; font-size: 15px; border: 1.5px solid #1f2a44; text-decoration: none;" href="https://www.instagram.com/oldiecola/" target="_blank" rel="noopener">올디콜라 인스타그램</a></p>
+</div>
+<img style="width: 100%; max-width: 860px; height: auto;" src="https://41aurum.github.io/blog/maps/aurum41guide_oldiecola_map_osm_v4_ko.jpg" alt="대전역에서 올디콜라를 거쳐 성심당 본점까지 걷는 약도" width="860" />
+<p style="text-align: center;" data-ke-size="size16"><a style="display: inline-block; margin: 4px; padding: 11px 20px; border-radius: 999px; font-weight: bold; font-size: 15px; text-decoration: none; background: #1f2a44; color: #ffffff; border: 1.5px solid #1f2a44;" href="https://map.kakao.com/link/to/올디콜라,36.328835,127.429357" target="_blank" rel="noopener">카카오맵으로 열기</a><a style="display: inline-block; margin: 4px; padding: 11px 20px; border-radius: 999px; font-weight: bold; font-size: 15px; text-decoration: none; background: #ffffff; color: #1f2a44; border: 1.5px solid #1f2a44;" href="https://www.google.com/maps/dir/?api=1&amp;origin=36.332294,127.434647&amp;waypoints=36.328835,127.429357&amp;destination=36.327743,127.427244&amp;travelmode=walking" target="_blank" rel="noopener">구글 지도로 열기</a></p>
+<p style="text-align: center; font-size: 12px; color: #8a8a8a;" data-ke-size="size16">지도 데이터 &copy; OpenStreetMap contributors (ODbL)</p>
+<p style="text-align: center; font-size: 13px; color: #7a6a55;" data-ke-size="size14">대전역&middot;성심당 본점&middot;중앙시장&middot;올디콜라가 모두 올디콜라에서 직선 500m 안. 누르면 크게 볼 수 있습니다.</p>
+</div>
+<section id="c1"><header class="ag-chap">
+<section class="ag-cap">
+<section class="ag-capn ag-ic ag-ic-road" aria-hidden="true">&nbsp;</section>
+</section>
+<span class="ag-kicker">아우름 큐레이션</span>
+<section class="ag-h2" role="heading" aria-level="2">대전역에서 걸어서 10분대, 성심당에서 5분</section>
+</header>
+<div class="ag-body">
+<p data-ke-size="size16">대전 여행의 마지막은 대개 같습니다. 빵 봉투는 무겁고, 기차는 한 시간 뒤. 올디콜라는 그 한 시간을 위한 자리입니다. 대전역에서 걸어서 10분대(788&ndash;942m), 성심당 본점에서는 5분(309m). 중앙로역 1번 출구에서는 6분이면 닿습니다.</p>
+<div style="margin: 20px 0; padding: 16px 18px; border-left: 4px solid #b08d57; background: #fbf8f2; font-size: 15px; line-height: 1.85; color: #4a4036;">
+<p style="margin: 0 0 6px;" data-ke-size="size16"><b>아우름 큐레이션 &middot; 왜 하필 올디콜라냐면</b></p>
+<p style="margin: 0 0 10px;" data-ke-size="size16">대전의 <b>수제콜라 전문점</b>입니다. 코카콜라, 펩시는 물론 전국의 다른 수제콜라집과 견줘 봐도, 작가 양승진이 <b>"대한민국에서 콜라는 여기가 제일 맛있다"</b>고 인정한 집. 그래서 단골이 됐고, 그래서 그림까지 걸었습니다.</p>
+<div style="height: 14px; overflow: hidden;">&nbsp;</div>
+<p style="text-align: left; line-height: 1.8; color: #333; margin-top: 1.1em;" data-ke-size="size16">이 집 콜라는 검지 않습니다. 물처럼 투명한데, 마셔 보면 분명 콜라입니다. 뭘 넣었는지는 대표님이 끝까지 말해 주지 않습니다. 재료 하나 맞히려다 맛을 놓친다는 이유입니다. 그러니 이 집에서는 맞히지 말고, 그냥 마시면 됩니다.</p>
+<div style="height: 14px; overflow: hidden;">&nbsp;</div>
+<p style="text-align: left; line-height: 1.8; color: #333; margin-top: 1.1em;" data-ke-size="size16"><b>아우름이 전하는 이야기.</b> 2025년 6월 15일, 올디콜라가 문을 연 날. 작가는 첫 작품 「Hammer, Mirror, Etiquette」를 선물로 들고 갔습니다. 장사하는 사람에게 필요한 무기와 방패를 한 달 넘게 고민해서 그린 그림입니다. 1년 뒤에는 둘이 함께 까치 전용잔과 반다나를 만들었고, 그다음엔 그림 여섯 점이 벽에 걸렸습니다. 손님으로 들어갔다가 작가로 돌아온 셈입니다.</p>
+<div style="height: 14px; overflow: hidden;">&nbsp;</div>
+<p style="text-align: left; line-height: 1.8; color: #333; margin-top: 1.1em;" data-ke-size="size16">칵테일은 그 까치 전용잔에 담겨 나옵니다. 독일 라스탈(RASTAL)의 크래프트마스터 원 잔에 대전의 새, 까치를 새겼습니다. 향이 잔 안에 모이도록 볼이 둥근 잔이라, 한 모금 전에 코부터 즐겁습니다.</p>
+<p style="font-size: 16px !important; line-height: 30px !important; margin-top: 18px !important;" data-ke-size="size16">작가는 라스탈 잔을 직접 써 왔습니다. 콜라나 탄산음료를 따르면 탄산이 오래 머금어지고, 맥주는 거품이 오래 유지돼 맛과 풍미가 끝까지 갑니다. 같은 음료도 잔 하나로 달라집니다.</p>
+<style>#adv-oc#adv-oc{--ac:#1559A9;--ink:#14233F;--mute:#615E55;--line:#D9D0BE;--paper:#FBF9F4;--sand:#F3F2EC;display:block!important;margin:36px 0 40px!important;padding:22px 24px 18px!important;background:var(--paper)!important;border:1px solid var(--line)!important;border-radius:0!important;box-shadow:none!important;color:var(--ink)!important;font-family:'Noto Sans KR','Pretendard',sans-serif!important;word-break:keep-all!important;text-align:left!important}#adv-oc#adv-oc p{margin:0!important;padding:0!important;background:none!important;border:0!important;text-indent:0!important}#adv-oc#adv-oc p::before,#adv-oc#adv-oc p::after,#adv-oc#adv-oc a::after{content:none!important;display:none!important}#adv-oc#adv-oc .adl{display:block!important;font-size:12.5px!important;line-height:1.4!important;letter-spacing:.14em!important;color:var(--mute)!important;font-weight:500!important;margin:0 0 14px!important}#adv-oc#adv-oc .adv-say{font-family:'Noto Serif KR','Hahmlet',serif!important;font-size:17px!important;line-height:1.6!important;color:var(--ink)!important;font-weight:500!important;margin:0 0 18px!important;text-wrap:pretty}#adv-oc#adv-oc .adv-ph{display:flex!important;align-items:center!important;justify-content:center!important;aspect-ratio:1/1;background:var(--sand)!important;border:1px solid var(--line)!important;border-radius:0!important;padding:14px!important;overflow:hidden!important;text-decoration:none!important;box-shadow:none!important}#adv-oc#adv-oc .adv-ph img{display:block!important;width:100%!important;height:100%!important;max-width:none!important;margin:0!important;object-fit:contain!important;mix-blend-mode:multiply;border-radius:0!important;box-shadow:none!important}#adv-oc#adv-oc .adv-why{font-size:13.5px!important;line-height:1.5!important;color:var(--ac)!important;font-weight:600!important;letter-spacing:.02em!important;margin:12px 0 4px!important}#adv-oc#adv-oc .adv-nm{font-size:13px!important;line-height:1.5!important;color:var(--mute)!important;margin:0 0 12px!important}#adv-oc#adv-oc .btns{display:block!important;margin:0!important;gap:0!important}#adv-oc#adv-oc .btns a.btn{display:flex!important;align-items:center!important;justify-content:space-between!important;gap:10px!important;min-height:48px!important;height:auto!important;width:100%!important;max-width:none!important;box-sizing:border-box!important;padding:10px 16px!important;background:var(--paper)!important;border:1.5px solid var(--ac)!important;border-radius:0!important;color:var(--ac)!important;font-size:15px!important;line-height:1.4!important;font-weight:600!important;text-decoration:none!important;text-align:left!important;box-shadow:none!important}#adv-oc#adv-oc .btns a.btn::after{content:'\2192'!important;display:inline!important;font-weight:400!important}#adv-oc#adv-oc .btns a.btn:hover,#adv-oc#adv-oc .btns a.btn:focus-visible{background:var(--ac)!important;color:#fff!important}#adv-oc#adv-oc .adisc{display:block!important;font-size:12px!important;line-height:1.5!important;color:var(--mute)!important;margin:14px 0 0!important}#adv-oc#adv-oc.adv-1 .adv-row{display:grid!important;grid-template-columns:240px 1fr!important;gap:26px!important;align-items:center!important}@media (max-width:560px){#adv-oc#adv-oc{padding:16px 12px 14px!important;margin:30px 0 34px!important}#adv-oc#adv-oc .adv-say{font-size:16px!important}#adv-oc#adv-oc.adv-1 .adv-row{grid-template-columns:1fr!important;gap:4px!important}#adv-oc#adv-oc.adv-1 .adv-ph{aspect-ratio:4/3}}</style>
+<aside id="adv-oc" class="ad adv adv-1">
+<p class="adl" data-ke-size="size16">광고 &middot; 쿠팡 파트너스</p>
+<div class="adv-row"><a class="adv-ph" href="https://link.coupang.com/a/i2ZUgH91xY" target="_blank" rel="sponsored noopener"><img src="https://t2a.coupangcdn.com/thumbnails/remote/492x492ex/image/vendor_inventory/c924/815ffb97bce4566b78d6d8f1ae24f00ad7c260d3ff958b7f59871975734c.jpg" alt="RASTAL 베네벤토 워터 고블렛잔" width="492" height="492" /></a>
+<div class="adv-tx">
+<p class="adv-say" data-ke-size="size16">같은 음료도 잔 하나로 달라집니다.</p>
+<p class="adv-why" data-ke-size="size16">고른 기준 &middot; 독일 라스탈(RASTAL)</p>
+<p class="adv-nm" data-ke-size="size16">RASTAL 베네벤토 워터 고블렛잔</p>
+<div class="btns"><a class="btn" href="https://link.coupang.com/a/i2ZUgH91xY" target="_blank" rel="sponsored noopener">라스탈 잔 보기</a></div>
+</div>
+</div>
+<p class="adisc" data-ke-size="size16">이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
+</aside>
+<p data-ke-size="size16">&nbsp;</p>
+<div style="height: 14px; overflow: hidden;">&nbsp;</div>
+<p style="margin: 1.1em 0 0 0;" data-ke-size="size16">그리고 이 집의 숨은 메뉴는 <b>대표님</b>입니다. 시음회를 열고 술을 직접 빚어 본 경험, 화학 석사의 지식, 예술을 보는 눈까지 갖춘 분이라 콜라 한 잔, 칵테일 한 잔마다 다 이유가 있습니다. <b>바 테이블에 앉아 꼭 말을 걸어 보세요.</b> 콜라와 칵테일을 그 이야기와 함께 마셔야, 같은 값에 맛 하나가 더 나옵니다. 이 집을 제일 이득 보며 즐기는 방법입니다.</p>
+</div>
+<div style="margin: 18px 0 22px; padding: 16px 18px; border: 1px solid #e3ddd0; border-radius: 16px; background: #fbf8f2;">
+<p style="margin: 0 0 10px; font-size: 13px; letter-spacing: .06em; color: #8a7a62;" data-ke-size="size14"><b>올디콜라에서 하나 더 &middot; 대전 기념품</b></p>
+<p style="margin: 0 0 8px; font-size: 15px; line-height: 1.7; color: #333;" data-ke-size="size16"><b>꿈돌이 티셔츠.</b> 대전 디자인 스튜디오 '99디자인 스튜디오'가 대전 스페셜 에디션으로 만든 꿈돌이 티셔츠를 올디콜라에서 팝니다. 1993 대전엑스포의 그 꿈돌이가 이번엔 입는 기념품으로 돌아왔습니다. 대전에 다녀간 증거로는 빵 봉투보다 오래갑니다.</p>
+<p style="margin: 0 0 8px; font-size: 15px; line-height: 1.7; color: #333;" data-ke-size="size16"><b>올디콜라 반다나.</b> 대전 중구 원도심 상권활성화 사업 「단골 꼴라보!」에서 아우름이 기획하고 99디자인 스튜디오가 까치 패턴을 그린 면 100% 50&times;50cm 반다나. 257장만 만들었습니다. 가격표는 붙어 있지만 관심을 보이면 그냥 드린다는 게 대표님 공지입니다(10월 29일 인스타그램 기준). 단, 말 안 하면 없습니다.</p>
+<p style="margin: 10px 0 0; text-align: center;" data-ke-size="size16"><a style="display: inline-block; margin: 4px; padding: 11px 20px; border-radius: 999px; background: #ffffff; color: #1f2a44; font-weight: bold; font-size: 15px; border: 1.5px solid #1f2a44; text-decoration: none;" href="https://www.instagram.com/99_design_studio/" target="_blank" rel="noopener">📷 99디자인 스튜디오 인스타그램</a></p>
+</div>
+<div style="margin: 18px 0 22px; padding: 16px 18px; border: 1px solid #e3ddd0; border-radius: 16px; background: #fbf8f2;">
+<p style="margin: 0 0 10px; font-size: 13px; letter-spacing: .06em; color: #8a7a62;" data-ke-size="size14"><b>아우름이 고른 반나절 &middot; 평일 기준</b></p>
+<p style="margin: 0 0 8px; font-size: 15px; line-height: 1.7; color: #333;" data-ke-size="size16"><b>12:00</b>&nbsp; 대전역 도착 &rarr; <b>12:20</b>&nbsp; 성심당 본점에서 빵 고르기</p>
+<p style="margin: 0 0 8px; font-size: 15px; line-height: 1.7; color: #333;" data-ke-size="size16"><b>13:30</b>&nbsp; 으능정이 거리&middot;중앙로 지하상가 산책</p>
+<p style="margin: 0; font-size: 15px; line-height: 1.7; color: #333;" data-ke-size="size16"><b>15:00</b>&nbsp; 올디콜라 입장, 그림 한 점에 한 잔 &rarr; <b>16:30</b>&nbsp; 대전역으로</p>
+</div>
+<p data-ke-size="size16">이 순서인 이유는 단순합니다. 올디콜라는 평일 오후 3시(주말 1시)에 문을 엽니다. 빵은 오전에 사야 고를 게 남고, 그림은 해 질 무렵 조명 아래가 제일 예쁩니다. <b>먹는 순서와 보는 순서가 저절로 맞아떨어지는 동선</b>이라, 생색 좀 내겠습니다.</p>
+<div style="margin: 18px 0 22px; padding: 16px 18px; border: 1px solid #e3ddd0; border-radius: 16px; background: #fbf8f2;">
+<p style="margin: 0 0 10px; font-size: 13px; letter-spacing: .06em; color: #8a7a62;" data-ke-size="size14"><b>낮의 올디콜라 &middot; 평일 15:00 / 주말 13:00 오픈</b></p>
+<p style="margin: 0 0 8px; font-size: 15px; line-height: 1.7; color: #333;" data-ke-size="size16"><b>콜라부터.</b> 이 집의 본업은 수제콜라입니다. 첫 잔은 콜라로 입맛을 맞추고, 그림 앞에서는 논알코올 페어링으로 이어 가면 낮술 걱정 없이 여섯 점을 다 돕니다.</p>
+<p style="margin: 0 0 8px; font-size: 15px; line-height: 1.7; color: #333;" data-ke-size="size16"><b>빵 봉투는 들고 들어오세요.</b> 냄새가 심하지 않은 음식이라면 가져와 먹어도 됩니다. 성심당 빵도 잘 어울리지만, 작가가 개인적으로 꼽는 짝은 <b>성심당 본점 지하 1층 '샌드위치 정거장'</b>의 샌드위치입니다. 잠봉뵈르나 애플브리치즈 하나 포장해 와서 수제콜라와 같이 드세요. 짭짤한 햄과 치즈 뒤에 탄산 한 모금. 이 조합을 알고 나면 대전역 가는 길이 아쉬워집니다.</p>
+<p style="margin: 0px 0px 8px; font-size: 15px !important; line-height: 27px !important; color: #333333;" data-ke-size="size16">성심당에서 계획보다 한 봉투 더 사는 건 대전 여행의 법칙입니다. 손이 모자랄 때를 위해 접히는 가방 하나를 주머니에 넣어 오세요.</p>
+<p style="margin: 0; font-size: 15px; line-height: 1.7; color: #333;" data-ke-size="size16"><b>헤드폰은 낮에 쓰는 게 이득.</b> 해가 남아 있을 때 흔들의자에 앉아 오디오 도슨트를 한 작품씩 끝까지 들을 수 있습니다. 듣고 싶은 음악 신청도 받아 줍니다.</p>
+</div>
+<figure class="imageblock alignCenter" data-ke-mobileStyle="widthOrigin" data-filename="aurum41guide_oldiecola_02b_sandwich_pair.jpg" data-origin-width="1600" data-origin-height="480"><span data-url="https://blog.kakaocdn.net/dna/tPdFR/dJMcairY2qQ/AAAAAAAAAAAAAAAAAAAAAOBUnUNBwNOaQ8dlZSJXUNx9uZE9zDw1vBMXF6MBgfi8/img.jpg?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=U9lHQlzuNFOn0k%2F8lUtKSKtTzo0%3D" data-phocus="https://blog.kakaocdn.net/dna/tPdFR/dJMcairY2qQ/AAAAAAAAAAAAAAAAAAAAAOBUnUNBwNOaQ8dlZSJXUNx9uZE9zDw1vBMXF6MBgfi8/img.jpg?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=U9lHQlzuNFOn0k%2F8lUtKSKtTzo0%3D"><img src="https://blog.kakaocdn.net/dna/tPdFR/dJMcairY2qQ/AAAAAAAAAAAAAAAAAAAAAOBUnUNBwNOaQ8dlZSJXUNx9uZE9zDw1vBMXF6MBgfi8/img.jpg?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=U9lHQlzuNFOn0k%2F8lUtKSKtTzo0%3D" srcset="https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FtPdFR%2FdJMcairY2qQ%2FAAAAAAAAAAAAAAAAAAAAAOBUnUNBwNOaQ8dlZSJXUNx9uZE9zDw1vBMXF6MBgfi8%2Fimg.jpg%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1796050799%26allow_ip%3D%26allow_referer%3D%26signature%3DU9lHQlzuNFOn0k%252F8lUtKSKtTzo0%253D" onerror="this.onerror=null; this.src='//t1.daumcdn.net/tistory_admin/static/images/no-image-v1.png'; this.srcset='//t1.daumcdn.net/tistory_admin/static/images/no-image-v1.png';" loading="lazy" width="1600" height="480" data-filename="aurum41guide_oldiecola_02b_sandwich_pair.jpg" data-origin-width="1600" data-origin-height="480"/></span></figure>
+
+<p style="text-align: center; font-size: 13px; color: #7a6a55; margin: 6px 0 22px;" data-ke-size="size14">성심당 본점에서 올디콜라까지 걸어서 5분. 샌드위치가 식기 전에 도착합니다.</p>
+<div style="margin: 18px 0 22px; padding: 16px 18px; border: 1px solid #e3ddd0; border-radius: 16px; background: #fbf8f2;">
+<p style="margin: 0 0 10px; font-size: 13px; letter-spacing: .06em; color: #8a7a62;" data-ke-size="size14"><b>밤의 올디콜라 &middot; 새벽 1시까지</b></p>
+<p style="margin: 0 0 8px; font-size: 15px; line-height: 1.7; color: #333;" data-ke-size="size16"><b>18:00 대전스카이로드.</b> 올디콜라와 같은 은행동, 으능정이 거리 위 LED 천장에 영상이 흐릅니다. 동절기(10~3월) 18:00&ndash;22:00, 하절기(4~9월) 19:00&ndash;23:00, 50분 상영&middot;10분 휴식.</p>
+<p style="margin: 0 0 8px; font-size: 15px; line-height: 1.7; color: #333;" data-ke-size="size16"><b>저녁을 먹고 다시 올디콜라.</b> 밤에는 칵테일 페어링 차례입니다. 작가 추천 알코올은 단연 「밤바다」. 「밤바다, 달빛 파도, 달빛」은 이름 그대로 밤에 앞에 앉아야 제값을 합니다.</p>
+<p style="margin: 0; font-size: 15px; line-height: 1.7; color: #333;" data-ke-size="size16"><b>바 테이블 자리를 고르세요.</b> 대표님이 만드는 과정을 보여 주며 콜라와 술 이야기를 풀어 주는 자리입니다. 밤이 길어지는 이유가 여기 있습니다.</p>
+<p style="margin: 10px 0 0; font-size: 13px; line-height: 1.7; color: #c0392b;" data-ke-size="size14">올디콜라 월&middot;화 휴무 &middot; 대전스카이로드 월요일 휴무(공휴일은 운영)</p>
+</div>
+<div style="margin: 18px 0 22px; padding: 16px 18px; border: 1px solid #e3ddd0; border-radius: 16px; background: #fbf8f2;">
+<p style="margin: 0 0 10px; font-size: 13px; letter-spacing: .06em; color: #8a7a62;" data-ke-size="size14"><b>1박 2일이라면 &middot; 낮과 밤을 둘 다 보는 유일한 방법</b></p>
+<p style="margin: 0 0 6px; font-size: 14px; font-weight: bold; color: #1f2a44;" data-ke-size="size16">첫날 &middot; 원도심의 밤</p>
+<p style="margin: 0 0 8px; font-size: 15px; line-height: 1.7; color: #333;" data-ke-size="size16"><b>12:00</b>&nbsp; 대전역 도착, 짐은 역 보관함이나 숙소에 &rarr; <b>12:20</b>&nbsp; 성심당 본점</p>
+<p style="margin: 0 0 8px; font-size: 15px; line-height: 1.7; color: #333;" data-ke-size="size16"><b>13:30</b>&nbsp; 으능정이 거리&middot;중앙로 지하상가 &rarr; <b>15:00</b>&nbsp; 숙소 체크인</p>
+<p style="margin: 0 0 8px; font-size: 15px; line-height: 1.7; color: #333;" data-ke-size="size16"><b>18:00</b>&nbsp; 대전스카이로드 &rarr; <b>19:00</b>&nbsp; 저녁</p>
+<p style="margin: 0 0 8px; font-size: 15px; line-height: 1.7; color: #333;" data-ke-size="size16"><b>20:30</b>&nbsp; 올디콜라 &middot; 칵테일 페어링, 바 테이블에서 대표님과 한 잔</p>
+<p style="margin: 14px 0 6px; font-size: 14px; font-weight: bold; color: #1f2a44; border-top: 1px dashed #d8cfbd; padding-top: 12px;" data-ke-size="size16">둘째 날 &middot; 원도심의 낮</p>
+<p style="margin: 0 0 8px; font-size: 15px; line-height: 1.7; color: #333;" data-ke-size="size16"><b>11:30</b>&nbsp; 소제동 산책, 관사촌 골목의 한옥 카페에서 브런치</p>
+<p style="margin: 0 0 8px; font-size: 15px; line-height: 1.7; color: #333;" data-ke-size="size16"><b>13:00</b>&nbsp; 올디콜라(주말 오픈) &middot; 콜라와 논알코올 페어링, 헤드폰 도슨트로 어젯밤 못 들은 작품 마저 듣기</p>
+<p style="margin: 0 0 8px; font-size: 15px; line-height: 1.7; color: #333;" data-ke-size="size16"><b>15:00</b>&nbsp; 숙소&middot;역 보관함에서 짐 찾기 &rarr; 대전역</p>
+<p style="margin: 10px 0 0; font-size: 13px; line-height: 1.7; color: #7a6a55;" data-ke-size="size14">숙소는 대전역&middot;원도심권이 편합니다. 모든 동선이 걸어서 이어지고, 다음 날 아침 열차도 가깝습니다. 평일 일정이면 둘째 날 올디콜라는 15:00 오픈이니 순서를 소제동 뒤로 미루세요.</p>
+<div class="pg-yg">
+<p class="pg-yg-tag" data-ke-size="size14"><span class="pre">숙소 &middot; 여기어때</span><span class="aff">광고 &middot; 여기어때 제휴</span></p>
+<p class="pg-yg-h" data-ke-size="size16">첫날 밤 &middot; 원도심에서 하룻밤</p>
+<p class="pg-yg-s" data-ke-size="size16">세 곳 모두 대전역에서 직선 700m 안, 대흥동 쪽입니다. 성심당&middot;올디콜라&middot;스카이로드를 다 걸어서 오갈 수 있는 거리라 차 키는 숙소에 두고 다니면 됩니다.</p>
+<img style="float: left; width: 96px; height: 72px; object-fit: cover; border-radius: 10px; margin: 2px 14px 0 0;" src="https://image.withstatic.com/property/2026/08/31/f5/f53f6bac8d9d463eb5b596f63499e5ac.jpg" alt="대전 마중호텔" />
+<p class="pg-yg-i" data-ke-size="size16"><b>대전 마중호텔</b><span class="m">부티크 호텔형 스테이 &middot; 대전역 직선 697m &middot; 빵&middot;케이크 보관과 짐 보관함 무료</span><span class="sc">여기어때 평점 9.6 &middot; 후기 132</span><a class="yg aff-yg" style="display: block; width: fit-content; margin: 10px 0 2px; padding: 13px 20px; min-height: 44px; box-sizing: border-box; border-radius: 999px; background: #ffffff; border: 1.5px solid #33404f; color: #33404f; font-weight: bold; font-size: 15px; line-height: 1.2; text-decoration: none; white-space: nowrap;" href="https://3ha.in/r/919941" target="_blank" rel="noopener sponsored">여기어때에서 보기 &rarr;</a></p>
+<img style="float: left; width: 96px; height: 72px; object-fit: cover; border-radius: 10px; margin: 2px 14px 0 0;" src="https://image.withstatic.com/property/2026/10/08/5a/5ac16733d9824f5db394cd40739f1ed4.jpg" alt="대흥 미타스야 료칸 호텔" />
+<p class="pg-yg-i" data-ke-size="size16"><b>대흥 미타스야 료칸 호텔</b><span class="m">료칸 스타일 부티크 스테이 &middot; 대전역 직선 684m &middot; 새로 문 연 곳</span><span class="sc">여기어때 평점 9.7 &middot; 후기 14</span><a class="yg aff-yg" style="display: block; width: fit-content; margin: 10px 0 2px; padding: 13px 20px; min-height: 44px; box-sizing: border-box; border-radius: 999px; background: #ffffff; border: 1.5px solid #33404f; color: #33404f; font-weight: bold; font-size: 15px; line-height: 1.2; text-decoration: none; white-space: nowrap;" href="https://3ha.in/r/919938" target="_blank" rel="noopener sponsored">여기어때에서 보기 &rarr;</a></p>
+<img style="float: left; width: 96px; height: 72px; object-fit: cover; border-radius: 10px; margin: 2px 14px 0 0;" src="https://image.withstatic.com/property/2026/08/13/b7/b7805ae86bb341559977287a3ec2bb58.jpg" alt="콩 HOTEL 대흥점" />
+<p class="pg-yg-i" data-ke-size="size16"><b>콩 HOTEL 대흥점</b><span class="m">리뉴얼 호텔형 스테이 &middot; 대전역 직선 675m &middot; 2026년 3월 새 단장</span><span class="sc">여기어때 평점 9.5 &middot; 후기 1,786</span><a class="yg aff-yg" style="display: block; width: fit-content; margin: 10px 0 2px; padding: 13px 20px; min-height: 44px; box-sizing: border-box; border-radius: 999px; background: #ffffff; border: 1.5px solid #33404f; color: #33404f; font-weight: bold; font-size: 15px; line-height: 1.2; text-decoration: none; white-space: nowrap;" href="https://3ha.in/r/919940" target="_blank" rel="noopener sponsored">여기어때에서 보기 &rarr;</a></p>
+<p class="pg-yg-n" data-ke-size="size14">평점&middot;후기 수는 여기어때 2026년 11월 18일 기준입니다. 요금은 날짜마다 달라 버튼에서 확인하세요. 마중호텔은 성심당 빵 봉투를 맡겨 두고 올디콜라로 가기 좋습니다.</p>
+</div>
+<p style="margin: 6px 0 0; font-size: 13px; line-height: 1.7; color: #c0392b;" data-ke-size="size14">올디콜라가 쉬는 월&middot;화가 끼지 않게, 수~일 사이로 잡으세요.</p>
+<p style="margin: 10px 0 0; text-align: center;" data-ke-size="size16"><a style="display: inline-block; margin: 4px; padding: 11px 20px; border-radius: 999px; background: #ffffff; color: #1f2a44; font-weight: bold; font-size: 15px; border: 1.5px solid #1f2a44; text-decoration: none;" href="https://www.instagram.com/oldiecola/" target="_blank" rel="noopener">📷 자리&middot;영업 문의는 올디콜라 인스타그램</a></p>
+</div>
+<div style="margin: 18px 0 24px; padding: 14px 16px; border-radius: 14px; background: #f4f6f9; font-size: 14px; line-height: 1.75; color: #33404f;">
+<p style="margin: 0 0 4px;" data-ke-size="size14"><b>기차로 오는 길 &middot; 편도, 일반실 어른 1명</b></p>
+<p style="margin: 0;" data-ke-size="size14">서울역 &rarr; 대전역 KTX 23,700원 &middot; 50분 &ndash; 1시간 50분</p>
+<p style="margin: 0;" data-ke-size="size14">부산역 &rarr; 대전역 KTX 36,200원 &middot; 1시간 20분 &ndash; 2시간 20분</p>
+<p style="margin: 6px 0 0; font-size: 12px; color: #7a8594;" data-ke-size="size14">2026년 11월 7일 시간표 기준. 열차마다 걸리는 시간이 다르니 예매할 때 다시 확인하세요.</p>
+<p style="margin: 10px 0 0 0; font-size: 12px !important;" data-ke-size="size14"><b>차로 오는 길 &middot; 서울 출발 왕복, 승용차 1대</b></p>
+<p style="margin: 0; font-size: 12px !important;" data-ke-size="size14">거리 약 320km (편도 약 160km, 경부고속도로) &middot; 2시간 안팎</p>
+<p style="margin: 0; font-size: 12px !important;" data-ke-size="size14">유류비 약 49,500원 (연비 12km/L, 휘발유 전국 평균 1,855원/L 기준)</p>
+<p style="margin: 0; font-size: 12px !important;" data-ke-size="size14">통행료 약 16,400원 (편도 약 8,200원, 1종 승용차)</p>
+<p style="margin: 0; font-size: 12px !important;" data-ke-size="size14"><b>합계 약 66,000원</b>. 두 명이 타면 KTX 왕복 두 장(94,800원)보다 가볍습니다. 주차는 올디콜라 근처 노상공영주차장이나 중앙시장 제3주차장을 쓰세요.</p>
+<p style="margin: 0; font-size: 12px !important;" data-ke-size="size14">휘발유값은 오피넷 2026년 11월 16일 전국 평균 기준. 차와 운전 습관에 따라 달라집니다.</p>
+</div>
+<p data-ke-size="size16"><b>입구 찾기:</b> 간판만 보고 건물 앞을 지나치기 쉽습니다. 건물 오른쪽 골목으로 들어가면 문이 나옵니다.</p>
+<p data-ke-size="size16">천장 아래 선반에 네 점, 아래에 두 점. 흔들의자에 앉으면 그림이 눈높이보다 조금 위에 걸려서, 고개를 살짝 드는 자세가 됩니다. 칵테일 잔을 드는 각도와 같습니다.</p>
+<div style="margin: 20px 0; padding: 14px 16px; border-left: 4px solid #b08d57; background: #fbf8f2; font-size: 14px; line-height: 1.8; color: #4a4036;">
+<p style="margin: 0 0 4px;" data-ke-size="size14"><b>한국에서는 &middot; 카페 1인 1음료</b></p>
+<p style="margin: 0;" data-ke-size="size14">한국 카페와 바에서는 한 사람이 한 잔씩 주문하는 게 기본 예의로 통합니다. 전시를 보러 왔다면 페어링 한 잔이 입장권이라고 생각하면 편합니다.</p>
+<p style="margin: 6px 0 0; color: #7a6a55;" data-ke-size="size14">EN &middot; In Korean caf&eacute;s, one drink per person is the polite norm. 日本語 &middot; 韓国のカフェでは「1人1杯」がマナーです。中文 &middot; 在韩国咖啡馆，每人点一杯是基本礼仪。</p>
+</div>
+</div>
+</section>
+<section id="c2"><header class="ag-chap">
+<section class="ag-cap">
+<section class="ag-capn ag-ic ag-ic-glass" aria-hidden="true">&nbsp;</section>
+</section>
+<span class="ag-kicker">아우름 도슨트</span>
+<section class="ag-h2" role="heading" aria-level="2">작품 여섯 점, 음료 여섯 잔</section>
+</header>
+<div class="ag-body">
+<p data-ke-size="size16">이 전시의 규칙은 하나입니다. <b>작품 제목이 그대로 음료 이름</b>이 됩니다. 올디콜라가 그림의 색과 형태, 그 안의 이야기를 맛과 향으로 옮겼습니다. 어떤 잔은 그림의 색을 그대로 담았고, 어떤 잔은 익숙한 칵테일을 해체해서 다시 쌓았습니다.</p>
+<div style="margin: 20px 0; padding: 16px 18px; border-left: 4px solid #b08d57; background: #fbf8f2; font-size: 15px; line-height: 1.85; color: #4a4036;">
+<p data-ke-size="size16"><b>전 세계에서 대전, 올디콜라에서만 마실 수 있는 여섯 잔</b></p>
+<p data-ke-size="size16">이 칵테일들은 메뉴판에서 골라 온 게 아닙니다. 올디콜라 대표님이 작가의 작품 여섯 점을 한 점씩 해석해서 새로 만든 잔이고, 그림 앞에서 감상하며 마시도록 짝을 맞춘 <b>페어링 칵테일</b>입니다. 작품이 대전에 걸려 있는 동안, 이 잔도 여기서만 나옵니다.</p>
+<p data-ke-size="size16">작가가 여섯 잔을 다 마셔 봤는데, 하나도 빼놓을 게 없을 만큼 다 맛있습니다. 그래도 딱 하나씩 고르라면 <b><span style="color: #c8553d;">★</span> 논알코올은 「꽃잎의 옷장」</b>, <b><span style="color: #c8553d;">★</span> 알코올은 「밤바다, 달빛 파도, 달빛」</b>입니다.</p>
+</div>
+<figure class="imageblock alignCenter" data-ke-mobileStyle="widthOrigin" data-filename="aurum41guide_oldiecola_03_padokot_glass.jpg" data-origin-width="1000" data-origin-height="1200"><span data-url="https://blog.kakaocdn.net/dna/cYx3ih/dJMcaam502V/AAAAAAAAAAAAAAAAAAAAAFuVEZtAwl8ryhutTnt9r0Jrq2JQzD6D2edRbvo4chCP/img.jpg?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=DVmbQUQSm8%2BndtK8YE5H7bAGBWY%3D" data-phocus="https://blog.kakaocdn.net/dna/cYx3ih/dJMcaam502V/AAAAAAAAAAAAAAAAAAAAAFuVEZtAwl8ryhutTnt9r0Jrq2JQzD6D2edRbvo4chCP/img.jpg?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=DVmbQUQSm8%2BndtK8YE5H7bAGBWY%3D"><img src="https://blog.kakaocdn.net/dna/cYx3ih/dJMcaam502V/AAAAAAAAAAAAAAAAAAAAAFuVEZtAwl8ryhutTnt9r0Jrq2JQzD6D2edRbvo4chCP/img.jpg?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=DVmbQUQSm8%2BndtK8YE5H7bAGBWY%3D" srcset="https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FcYx3ih%2FdJMcaam502V%2FAAAAAAAAAAAAAAAAAAAAAFuVEZtAwl8ryhutTnt9r0Jrq2JQzD6D2edRbvo4chCP%2Fimg.jpg%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1796050799%26allow_ip%3D%26allow_referer%3D%26signature%3DDVmbQUQSm8%252BndtK8YE5H7bAGBWY%253D" onerror="this.onerror=null; this.src='//t1.daumcdn.net/tistory_admin/static/images/no-image-v1.png'; this.srcset='//t1.daumcdn.net/tistory_admin/static/images/no-image-v1.png';" loading="lazy" width="1000" height="1200" data-filename="aurum41guide_oldiecola_03_padokot_glass.jpg" data-origin-width="1000" data-origin-height="1200"/></span></figure>
+
+<p style="text-align: center; color: #7a6a55; font-size: 14px;" data-ke-size="size16">「파도, 꽃」 앞에서 「파도, 꽃」 한 잔. 노랑이 위에, 파랑이 아래에.</p>
+<p data-ke-size="size16">여섯 점 모두 2022년작, F50 캔버스(116.8&times;91cm)입니다. 아래 순서대로 보면 바다가 꽃이 되었다가, 옷이 되었다가, 밤이 됩니다.</p>
+</div>
+<blockquote class="ag-pull" data-ke-style="style1"><q>파도가 꽃이 되는 상상만으로도, 삶은 충분히 즐거워질 수 있다.</q><cite>양승진, 「파도, 꽃」 작가 노트</cite></blockquote>
+<section class="ag-work ag-strip">
+<div class="ag-workh"><span class="no">01</span>
+<section class="ag-h3" role="heading" aria-level="3">파도, 꽃</section>
+<small>WAVE, FLOWER</small></div>
+<div class="ag-art"><figure class="imageblock alignCenter" data-ke-mobileStyle="widthOrigin" data-filename="aurum41guide_oldiecola_04_padokot.jpg" data-origin-width="844" data-origin-height="1100"><span data-url="https://blog.kakaocdn.net/dna/bjfFDi/dJMcaam502X/AAAAAAAAAAAAAAAAAAAAAPudkQQ3VB6L8Mn9qmHSDvzh_ytQZC3XLAmJJZA5RK86/img.jpg?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=8flpL9BYRNDLmEJM%2Ft0OYCWf%2FrU%3D" data-phocus="https://blog.kakaocdn.net/dna/bjfFDi/dJMcaam502X/AAAAAAAAAAAAAAAAAAAAAPudkQQ3VB6L8Mn9qmHSDvzh_ytQZC3XLAmJJZA5RK86/img.jpg?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=8flpL9BYRNDLmEJM%2Ft0OYCWf%2FrU%3D"><img src="https://blog.kakaocdn.net/dna/bjfFDi/dJMcaam502X/AAAAAAAAAAAAAAAAAAAAAPudkQQ3VB6L8Mn9qmHSDvzh_ytQZC3XLAmJJZA5RK86/img.jpg?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=8flpL9BYRNDLmEJM%2Ft0OYCWf%2FrU%3D" srcset="https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FbjfFDi%2FdJMcaam502X%2FAAAAAAAAAAAAAAAAAAAAAPudkQQ3VB6L8Mn9qmHSDvzh_ytQZC3XLAmJJZA5RK86%2Fimg.jpg%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1796050799%26allow_ip%3D%26allow_referer%3D%26signature%3D8flpL9BYRNDLmEJM%252Ft0OYCWf%252FrU%253D" onerror="this.onerror=null; this.src='//t1.daumcdn.net/tistory_admin/static/images/no-image-v1.png'; this.srcset='//t1.daumcdn.net/tistory_admin/static/images/no-image-v1.png';" loading="lazy" width="844" height="1100" data-filename="aurum41guide_oldiecola_04_padokot.jpg" data-origin-width="844" data-origin-height="1100"/></span></figure>
+</div>
+<div class="g1">&nbsp;</div>
+<p class="ag-capc" data-ke-size="size16">솜&middot;유화&middot;캔버스 &middot; 116.8&times;91&times;15cm</p>
+<div class="g2">&nbsp;</div>
+<p class="ag-say" data-ke-size="size16"><b>"파도가 꽃이 되는 상상만으로도, 삶은 충분히 즐거워질 수 있다."</b> 모래사장 한가운데서 바닷물이 솟구쳐 겹겹이 꽃이 되는 장면입니다. 물감만으로는 볼륨이 안 나와서, 오래된 이불 속 솜을 풀어 캔버스에 올렸습니다.</p>
+<div class="g2">&nbsp;</div>
+<div class="ag-pairw"><figure class="imageblock alignCenter" data-ke-mobileStyle="widthOrigin" data-filename="aurum41guide_oldiecola_05a_padokot_drink.jpg" data-origin-width="1040" data-origin-height="1300"><span data-url="https://blog.kakaocdn.net/dna/UgbK1/dJMcai6yKkr/AAAAAAAAAAAAAAAAAAAAADfIEc1EDSQZPIpehWJqOjbdvhJyhm-xI0qOwafjp2oc/img.jpg?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=tm7qEze6GAIczyFPG6rG6k3yCQA%3D" data-phocus="https://blog.kakaocdn.net/dna/UgbK1/dJMcai6yKkr/AAAAAAAAAAAAAAAAAAAAADfIEc1EDSQZPIpehWJqOjbdvhJyhm-xI0qOwafjp2oc/img.jpg?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=tm7qEze6GAIczyFPG6rG6k3yCQA%3D"><img src="https://blog.kakaocdn.net/dna/UgbK1/dJMcai6yKkr/AAAAAAAAAAAAAAAAAAAAADfIEc1EDSQZPIpehWJqOjbdvhJyhm-xI0qOwafjp2oc/img.jpg?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=tm7qEze6GAIczyFPG6rG6k3yCQA%3D" srcset="https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FUgbK1%2FdJMcai6yKkr%2FAAAAAAAAAAAAAAAAAAAAADfIEc1EDSQZPIpehWJqOjbdvhJyhm-xI0qOwafjp2oc%2Fimg.jpg%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1796050799%26allow_ip%3D%26allow_referer%3D%26signature%3Dtm7qEze6GAIczyFPG6rG6k3yCQA%253D" onerror="this.onerror=null; this.src='//t1.daumcdn.net/tistory_admin/static/images/no-image-v1.png'; this.srcset='//t1.daumcdn.net/tistory_admin/static/images/no-image-v1.png';" loading="lazy" width="420" height="1300" data-filename="aurum41guide_oldiecola_05a_padokot_drink.jpg" data-origin-width="1040" data-origin-height="1300"/></span></figure>
+<figure class="imageblock alignCenter" data-ke-mobileStyle="widthOrigin" data-filename="aurum41guide_oldiecola_05_padokot_drawing.jpg" data-origin-width="800" data-origin-height="800"><span data-url="https://blog.kakaocdn.net/dna/cxqlo0/dJMcadKYcae/AAAAAAAAAAAAAAAAAAAAAOjVdg72YZ8XGBkZ40wWZH_deee7i7agqFlfcwhDuyB0/img.jpg?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=22GP4Ozq5uTEKDD54PNYei8cF2Q%3D" data-phocus="https://blog.kakaocdn.net/dna/cxqlo0/dJMcadKYcae/AAAAAAAAAAAAAAAAAAAAAOjVdg72YZ8XGBkZ40wWZH_deee7i7agqFlfcwhDuyB0/img.jpg?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=22GP4Ozq5uTEKDD54PNYei8cF2Q%3D"><img src="https://blog.kakaocdn.net/dna/cxqlo0/dJMcadKYcae/AAAAAAAAAAAAAAAAAAAAAOjVdg72YZ8XGBkZ40wWZH_deee7i7agqFlfcwhDuyB0/img.jpg?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=22GP4Ozq5uTEKDD54PNYei8cF2Q%3D" srcset="https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2Fcxqlo0%2FdJMcadKYcae%2FAAAAAAAAAAAAAAAAAAAAAOjVdg72YZ8XGBkZ40wWZH_deee7i7agqFlfcwhDuyB0%2Fimg.jpg%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1796050799%26allow_ip%3D%26allow_referer%3D%26signature%3D22GP4Ozq5uTEKDD54PNYei8cF2Q%253D" onerror="this.onerror=null; this.src='//t1.daumcdn.net/tistory_admin/static/images/no-image-v1.png'; this.srcset='//t1.daumcdn.net/tistory_admin/static/images/no-image-v1.png';" loading="lazy" width="420" height="800" data-filename="aurum41guide_oldiecola_05_padokot_drawing.jpg" data-origin-width="800" data-origin-height="800"/></span></figure>
+</div>
+<p class="ag-capc" data-ke-size="size16">「파도, 꽃」 한 잔과 작가의 드로잉. 모래빛 노랑 아래로 바다의 파랑이 가라앉았습니다. 노랑이 위에, 파랑이 아래에. 그림과 같은 순서입니다.</p>
+<div class="ag-vid">
+<p style="text-align: center;" data-ke-size="size16"><a style="display: inline-block; padding: 10px 18px; border-radius: 999px; background: #ffffff; color: #1f2a44; font-weight: bold; font-size: 14px; border: 1.5px solid #1f2a44; text-decoration: none;" href="https://youtu.be/mWF2vR1G3ww" target="_blank" rel="noopener">▶ 작가 해설 영상</a></p>
+</div>
+<div class="g3">&nbsp;</div>
+</section>
+<section class="ag-work ag-duo ag-l">
+<div class="ag-workh"><span class="no">02</span>
+<section class="ag-h3" role="heading" aria-level="3">캔버스, 핀 꽃</section>
+<small>FLOWERS BLOOMING ON CANVAS</small></div>
+<div class="ag-duog">
+<div class="ag-art"><figure class="imageblock alignCenter" data-ke-mobileStyle="widthOrigin" data-filename="aurum41guide_oldiecola_06_pinkkot.jpg" data-origin-width="825" data-origin-height="1100"><span data-url="https://blog.kakaocdn.net/dna/3GR8K/dJMcaam5020/AAAAAAAAAAAAAAAAAAAAAAjmGR2v0ek0M7ijebfOObNgfTMt1w42OzCMXYFQWOes/img.jpg?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=LRQRuu%2Bmh7oIjPY2ik%2BSKm%2ForLo%3D" data-phocus="https://blog.kakaocdn.net/dna/3GR8K/dJMcaam5020/AAAAAAAAAAAAAAAAAAAAAAjmGR2v0ek0M7ijebfOObNgfTMt1w42OzCMXYFQWOes/img.jpg?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=LRQRuu%2Bmh7oIjPY2ik%2BSKm%2ForLo%3D"><img src="https://blog.kakaocdn.net/dna/3GR8K/dJMcaam5020/AAAAAAAAAAAAAAAAAAAAAAjmGR2v0ek0M7ijebfOObNgfTMt1w42OzCMXYFQWOes/img.jpg?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=LRQRuu%2Bmh7oIjPY2ik%2BSKm%2ForLo%3D" srcset="https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2F3GR8K%2FdJMcaam5020%2FAAAAAAAAAAAAAAAAAAAAAAjmGR2v0ek0M7ijebfOObNgfTMt1w42OzCMXYFQWOes%2Fimg.jpg%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1796050799%26allow_ip%3D%26allow_referer%3D%26signature%3DLRQRuu%252Bmh7oIjPY2ik%252BSKm%252ForLo%253D" onerror="this.onerror=null; this.src='//t1.daumcdn.net/tistory_admin/static/images/no-image-v1.png'; this.srcset='//t1.daumcdn.net/tistory_admin/static/images/no-image-v1.png';" loading="lazy" width="825" height="1100" data-filename="aurum41guide_oldiecola_06_pinkkot.jpg" data-origin-width="825" data-origin-height="1100"/></span></figure>
+</div>
+<div class="ag-pairw"><figure class="imageblock alignCenter" data-ke-mobileStyle="widthOrigin" data-filename="aurum41guide_oldiecola_07_pin_drink.jpg" data-origin-width="1045" data-origin-height="1200"><span data-url="https://blog.kakaocdn.net/dna/bVEnS3/dJMcaam5022/AAAAAAAAAAAAAAAAAAAAAAkDBUnm2ZhG5cmPY_e2oY2GUkVWoNER9fR_yrpTeRXP/img.jpg?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=mv%2FfWBfl0xE5Pxr%2Bluxi51PEWhU%3D" data-phocus="https://blog.kakaocdn.net/dna/bVEnS3/dJMcaam5022/AAAAAAAAAAAAAAAAAAAAAAkDBUnm2ZhG5cmPY_e2oY2GUkVWoNER9fR_yrpTeRXP/img.jpg?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=mv%2FfWBfl0xE5Pxr%2Bluxi51PEWhU%3D"><img src="https://blog.kakaocdn.net/dna/bVEnS3/dJMcaam5022/AAAAAAAAAAAAAAAAAAAAAAkDBUnm2ZhG5cmPY_e2oY2GUkVWoNER9fR_yrpTeRXP/img.jpg?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=mv%2FfWBfl0xE5Pxr%2Bluxi51PEWhU%3D" srcset="https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FbVEnS3%2FdJMcaam5022%2FAAAAAAAAAAAAAAAAAAAAAAkDBUnm2ZhG5cmPY_e2oY2GUkVWoNER9fR_yrpTeRXP%2Fimg.jpg%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1796050799%26allow_ip%3D%26allow_referer%3D%26signature%3Dmv%252FfWBfl0xE5Pxr%252Bluxi51PEWhU%253D" onerror="this.onerror=null; this.src='//t1.daumcdn.net/tistory_admin/static/images/no-image-v1.png'; this.srcset='//t1.daumcdn.net/tistory_admin/static/images/no-image-v1.png';" loading="lazy" width="420" height="1200" data-filename="aurum41guide_oldiecola_07_pin_drink.jpg" data-origin-width="1045" data-origin-height="1200"/></span></figure>
+<figure class="imageblock alignCenter" data-ke-mobileStyle="widthOrigin" data-filename="aurum41guide_oldiecola_07b_pin_drawing.jpg" data-origin-width="1200" data-origin-height="1200"><span data-url="https://blog.kakaocdn.net/dna/bs4YOI/dJMcacegEmD/AAAAAAAAAAAAAAAAAAAAAFRvhJDFTNWo4PA0vNzOZgAQk-GDO80WsZZ_wry4rftt/img.jpg?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=1zIcO6kGVALqSeF3xIvswJTdfV8%3D" data-phocus="https://blog.kakaocdn.net/dna/bs4YOI/dJMcacegEmD/AAAAAAAAAAAAAAAAAAAAAFRvhJDFTNWo4PA0vNzOZgAQk-GDO80WsZZ_wry4rftt/img.jpg?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=1zIcO6kGVALqSeF3xIvswJTdfV8%3D"><img src="https://blog.kakaocdn.net/dna/bs4YOI/dJMcacegEmD/AAAAAAAAAAAAAAAAAAAAAFRvhJDFTNWo4PA0vNzOZgAQk-GDO80WsZZ_wry4rftt/img.jpg?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=1zIcO6kGVALqSeF3xIvswJTdfV8%3D" srcset="https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2Fbs4YOI%2FdJMcacegEmD%2FAAAAAAAAAAAAAAAAAAAAAFRvhJDFTNWo4PA0vNzOZgAQk-GDO80WsZZ_wry4rftt%2Fimg.jpg%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1796050799%26allow_ip%3D%26allow_referer%3D%26signature%3D1zIcO6kGVALqSeF3xIvswJTdfV8%253D" onerror="this.onerror=null; this.src='//t1.daumcdn.net/tistory_admin/static/images/no-image-v1.png'; this.srcset='//t1.daumcdn.net/tistory_admin/static/images/no-image-v1.png';" loading="lazy" width="420" height="1200" data-filename="aurum41guide_oldiecola_07b_pin_drawing.jpg" data-origin-width="1200" data-origin-height="1200"/></span></figure>
+</div>
+</div>
+<blockquote class="ag-wq" data-ke-style="style1"><b>"희미하고 아름다운 작은 기억 하나가 마음에 꽃을 피운다."</b> 화려한 꽃잎이 지나간 자리, 척박한 바탕 위에서도 어릴 적 받은 작은 온기 하나가 다시 꽃을 피운다는 이야기입니다. 배재영 작가의 섬유 꽃에서 영감을 받았습니다.</blockquote>
+<p class="ag-capc" data-ke-size="size16">종이&middot;유화&middot;캔버스 &middot; 116.8&times;91&times;38cm</p>
+<p class="ag-capc" data-ke-size="size16">「캔버스, 핀 꽃」 한 잔과 작가의 드로잉. 잔 바닥에 가라앉은 붉은 점 하나가 꽃의 심지 자리입니다.</p>
+<div class="ag-vid">
+<p style="text-align: center;" data-ke-size="size16"><a style="display: inline-block; padding: 10px 18px; border-radius: 999px; background: #ffffff; color: #1f2a44; font-weight: bold; font-size: 14px; border: 1.5px solid #1f2a44; text-decoration: none;" href="https://youtu.be/SN3ui506OcM" target="_blank" rel="noopener">▶ 작가 해설 영상</a></p>
+</div>
+</section>
+<section class="ag-work ag-duo ag-r"><span class="ag-best">★ 작가 추천 &middot; 논알코올 BEST</span>
+<div class="ag-workh"><span class="no">03</span>
+<section class="ag-h3" role="heading" aria-level="3">꽃잎의 옷장</section>
+<small>CLOSET OF PETALS</small></div>
+<div class="ag-duog">
+<div class="ag-art"><figure class="imageblock alignCenter" data-ke-mobileStyle="widthOrigin" data-filename="aurum41guide_oldiecola_08_closet.jpg" data-origin-width="885" data-origin-height="1100"><span data-url="https://blog.kakaocdn.net/dna/bMLoGG/dJMcaam5023/AAAAAAAAAAAAAAAAAAAAAGVGIMAUGsWaIwx-4YIv_fwFd_jSIZyeEe02sus4ASsT/img.jpg?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=fQcJk%2BurHEE6hRlRrJdf25Iw5n8%3D" data-phocus="https://blog.kakaocdn.net/dna/bMLoGG/dJMcaam5023/AAAAAAAAAAAAAAAAAAAAAGVGIMAUGsWaIwx-4YIv_fwFd_jSIZyeEe02sus4ASsT/img.jpg?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=fQcJk%2BurHEE6hRlRrJdf25Iw5n8%3D"><img src="https://blog.kakaocdn.net/dna/bMLoGG/dJMcaam5023/AAAAAAAAAAAAAAAAAAAAAGVGIMAUGsWaIwx-4YIv_fwFd_jSIZyeEe02sus4ASsT/img.jpg?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=fQcJk%2BurHEE6hRlRrJdf25Iw5n8%3D" srcset="https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FbMLoGG%2FdJMcaam5023%2FAAAAAAAAAAAAAAAAAAAAAGVGIMAUGsWaIwx-4YIv_fwFd_jSIZyeEe02sus4ASsT%2Fimg.jpg%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1796050799%26allow_ip%3D%26allow_referer%3D%26signature%3DfQcJk%252BurHEE6hRlRrJdf25Iw5n8%253D" onerror="this.onerror=null; this.src='//t1.daumcdn.net/tistory_admin/static/images/no-image-v1.png'; this.srcset='//t1.daumcdn.net/tistory_admin/static/images/no-image-v1.png';" loading="lazy" width="885" height="1100" data-filename="aurum41guide_oldiecola_08_closet.jpg" data-origin-width="885" data-origin-height="1100"/></span></figure>
+</div>
+<div class="ag-pairw"><figure class="imageblock alignCenter" data-ke-mobileStyle="widthOrigin" data-filename="aurum41guide_oldiecola_08a_closet_drink.jpg" data-origin-width="1100" data-origin-height="1742"><span data-url="https://blog.kakaocdn.net/dna/b6V1ye/dJMcabNpSUC/AAAAAAAAAAAAAAAAAAAAAI00ssRVAtDHoZYuOdJzhSIbfd5lo6r_bTqPi3_yW9Ws/img.jpg?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=TvIM6HX7DI8VbXN1ssDT9K6MdRQ%3D" data-phocus="https://blog.kakaocdn.net/dna/b6V1ye/dJMcabNpSUC/AAAAAAAAAAAAAAAAAAAAAI00ssRVAtDHoZYuOdJzhSIbfd5lo6r_bTqPi3_yW9Ws/img.jpg?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=TvIM6HX7DI8VbXN1ssDT9K6MdRQ%3D"><img src="https://blog.kakaocdn.net/dna/b6V1ye/dJMcabNpSUC/AAAAAAAAAAAAAAAAAAAAAI00ssRVAtDHoZYuOdJzhSIbfd5lo6r_bTqPi3_yW9Ws/img.jpg?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=TvIM6HX7DI8VbXN1ssDT9K6MdRQ%3D" srcset="https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2Fb6V1ye%2FdJMcabNpSUC%2FAAAAAAAAAAAAAAAAAAAAAI00ssRVAtDHoZYuOdJzhSIbfd5lo6r_bTqPi3_yW9Ws%2Fimg.jpg%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1796050799%26allow_ip%3D%26allow_referer%3D%26signature%3DTvIM6HX7DI8VbXN1ssDT9K6MdRQ%253D" onerror="this.onerror=null; this.src='//t1.daumcdn.net/tistory_admin/static/images/no-image-v1.png'; this.srcset='//t1.daumcdn.net/tistory_admin/static/images/no-image-v1.png';" loading="lazy" width="420" height="1742" data-filename="aurum41guide_oldiecola_08a_closet_drink.jpg" data-origin-width="1100" data-origin-height="1742"/></span></figure>
+<figure class="imageblock alignCenter" data-ke-mobileStyle="widthOrigin" data-filename="aurum41guide_oldiecola_08b_closet_drawing.jpg" data-origin-width="1200" data-origin-height="1200"><span data-url="https://blog.kakaocdn.net/dna/tfNrt/dJMcafhPnQz/AAAAAAAAAAAAAAAAAAAAAC7HaqR-MLOI1PXtHRl_qGwcD2t8IqaPuoj0D7DRT7oF/img.jpg?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=EaCUPzeSB3MNHVct%2BQ8Jjr%2FXgac%3D" data-phocus="https://blog.kakaocdn.net/dna/tfNrt/dJMcafhPnQz/AAAAAAAAAAAAAAAAAAAAAC7HaqR-MLOI1PXtHRl_qGwcD2t8IqaPuoj0D7DRT7oF/img.jpg?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=EaCUPzeSB3MNHVct%2BQ8Jjr%2FXgac%3D"><img src="https://blog.kakaocdn.net/dna/tfNrt/dJMcafhPnQz/AAAAAAAAAAAAAAAAAAAAAC7HaqR-MLOI1PXtHRl_qGwcD2t8IqaPuoj0D7DRT7oF/img.jpg?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=EaCUPzeSB3MNHVct%2BQ8Jjr%2FXgac%3D" srcset="https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FtfNrt%2FdJMcafhPnQz%2FAAAAAAAAAAAAAAAAAAAAAC7HaqR-MLOI1PXtHRl_qGwcD2t8IqaPuoj0D7DRT7oF%2Fimg.jpg%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1796050799%26allow_ip%3D%26allow_referer%3D%26signature%3DEaCUPzeSB3MNHVct%252BQ8Jjr%252FXgac%253D" onerror="this.onerror=null; this.src='//t1.daumcdn.net/tistory_admin/static/images/no-image-v1.png'; this.srcset='//t1.daumcdn.net/tistory_admin/static/images/no-image-v1.png';" loading="lazy" width="420" height="1200" data-filename="aurum41guide_oldiecola_08b_closet_drawing.jpg" data-origin-width="1200" data-origin-height="1200"/></span></figure>
+</div>
+</div>
+<blockquote class="ag-wq" data-ke-style="style1"><b>"매일의 기분에 따라 골라 입는 수만 가지 감정의 레이어."</b> 꽃잎이 꼭 꽃의 일부여야 할까, 라는 질문에서 시작했습니다. 꽃잎 하나하나를 그날 기분에 맞춰 꺼내 입는 마음의 옷으로 걸어 둔 옷장입니다.</blockquote>
+<p class="ag-capc" data-ke-size="size16">유화 혼합 재료&middot;캔버스 &middot; 116.8&times;91cm</p>
+<p class="ag-capc" data-ke-size="size16">「꽃잎의 옷장」 한 잔과 작가의 드로잉. 보랏빛이 아래로 갈수록 짙어집니다. 위에서부터 한 겹씩, 그날 기분을 꺼내 입듯 마셔 보세요.</p>
+<div class="ag-vid">
+<p style="text-align: center;" data-ke-size="size16"><a style="display: inline-block; padding: 10px 18px; border-radius: 999px; background: #ffffff; color: #1f2a44; font-weight: bold; font-size: 14px; border: 1.5px solid #1f2a44; text-decoration: none;" href="https://youtu.be/NhcG743lVUc" target="_blank" rel="noopener">▶ 작가 해설 영상</a></p>
+</div>
+</section>
+<aside class="ag-breath">
+<div class="b">
+<p class="t" data-ke-size="size16"><b>쉬어가기</b> &middot; 그림을 보다가 잔이 비면, 그건 감상이 끝난 게 아니라 <b>2부가 시작된</b> 겁니다. 다음 작품 이름을 주문하면 됩니다.</p>
+</div>
+</aside>
+<section class="ag-work ag-duo ag-l">
+<div class="ag-workh"><span class="no">04</span>
+<section class="ag-h3" role="heading" aria-level="3">파도</section>
+<small>THE WAVE</small></div>
+<div class="ag-duog">
+<div class="ag-art"><figure class="imageblock alignCenter" data-ke-mobileStyle="widthOrigin" data-filename="aurum41guide_oldiecola_09_pado.jpg" data-origin-width="880" data-origin-height="1100"><span data-url="https://blog.kakaocdn.net/dna/daPnD8/dJMcabNpSUI/AAAAAAAAAAAAAAAAAAAAAKNJnddEOXHkHTBEMP0Nm08JHfy1OqjrWG8nOGr7rH04/img.jpg?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=bqP2OGh8LWBXKLBOhUSu9DAbWpY%3D" data-phocus="https://blog.kakaocdn.net/dna/daPnD8/dJMcabNpSUI/AAAAAAAAAAAAAAAAAAAAAKNJnddEOXHkHTBEMP0Nm08JHfy1OqjrWG8nOGr7rH04/img.jpg?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=bqP2OGh8LWBXKLBOhUSu9DAbWpY%3D"><img src="https://blog.kakaocdn.net/dna/daPnD8/dJMcabNpSUI/AAAAAAAAAAAAAAAAAAAAAKNJnddEOXHkHTBEMP0Nm08JHfy1OqjrWG8nOGr7rH04/img.jpg?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=bqP2OGh8LWBXKLBOhUSu9DAbWpY%3D" srcset="https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FdaPnD8%2FdJMcabNpSUI%2FAAAAAAAAAAAAAAAAAAAAAKNJnddEOXHkHTBEMP0Nm08JHfy1OqjrWG8nOGr7rH04%2Fimg.jpg%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1796050799%26allow_ip%3D%26allow_referer%3D%26signature%3DbqP2OGh8LWBXKLBOhUSu9DAbWpY%253D" onerror="this.onerror=null; this.src='//t1.daumcdn.net/tistory_admin/static/images/no-image-v1.png'; this.srcset='//t1.daumcdn.net/tistory_admin/static/images/no-image-v1.png';" loading="lazy" width="880" height="1100" data-filename="aurum41guide_oldiecola_09_pado.jpg" data-origin-width="880" data-origin-height="1100"/></span></figure>
+</div>
+<div class="ag-pairw"><figure class="imageblock alignCenter" data-ke-mobileStyle="widthOrigin" data-filename="aurum41guide_oldiecola_10_pado_drink.jpg" data-origin-width="1039" data-origin-height="1200"><span data-url="https://blog.kakaocdn.net/dna/cKTrVv/dJMcaam5026/AAAAAAAAAAAAAAAAAAAAAGtkG4fZvJ_uoL0STi73jNQ22iq8huq9qwZNFqUk4fua/img.jpg?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=4mow17YxK%2BTLAL2tzdEfR7s06Ew%3D" data-phocus="https://blog.kakaocdn.net/dna/cKTrVv/dJMcaam5026/AAAAAAAAAAAAAAAAAAAAAGtkG4fZvJ_uoL0STi73jNQ22iq8huq9qwZNFqUk4fua/img.jpg?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=4mow17YxK%2BTLAL2tzdEfR7s06Ew%3D"><img src="https://blog.kakaocdn.net/dna/cKTrVv/dJMcaam5026/AAAAAAAAAAAAAAAAAAAAAGtkG4fZvJ_uoL0STi73jNQ22iq8huq9qwZNFqUk4fua/img.jpg?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=4mow17YxK%2BTLAL2tzdEfR7s06Ew%3D" srcset="https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FcKTrVv%2FdJMcaam5026%2FAAAAAAAAAAAAAAAAAAAAAGtkG4fZvJ_uoL0STi73jNQ22iq8huq9qwZNFqUk4fua%2Fimg.jpg%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1796050799%26allow_ip%3D%26allow_referer%3D%26signature%3D4mow17YxK%252BTLAL2tzdEfR7s06Ew%253D" onerror="this.onerror=null; this.src='//t1.daumcdn.net/tistory_admin/static/images/no-image-v1.png'; this.srcset='//t1.daumcdn.net/tistory_admin/static/images/no-image-v1.png';" loading="lazy" width="420" height="1200" data-filename="aurum41guide_oldiecola_10_pado_drink.jpg" data-origin-width="1039" data-origin-height="1200"/></span></figure>
+<figure class="imageblock alignCenter" data-ke-mobileStyle="widthOrigin" data-filename="aurum41guide_oldiecola_11_pado_drawing.jpg" data-origin-width="800" data-origin-height="800"><span data-url="https://blog.kakaocdn.net/dna/bfhBrt/dJMcabGlgIV/AAAAAAAAAAAAAAAAAAAAAG-__ETeEogn4psZKSVp9Z00rT8wgpEI3rRMFpBsIcGV/img.jpg?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=Tr3WoWE6YTOgkiCGxDLw%2BLy0QRk%3D" data-phocus="https://blog.kakaocdn.net/dna/bfhBrt/dJMcabGlgIV/AAAAAAAAAAAAAAAAAAAAAG-__ETeEogn4psZKSVp9Z00rT8wgpEI3rRMFpBsIcGV/img.jpg?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=Tr3WoWE6YTOgkiCGxDLw%2BLy0QRk%3D"><img src="https://blog.kakaocdn.net/dna/bfhBrt/dJMcabGlgIV/AAAAAAAAAAAAAAAAAAAAAG-__ETeEogn4psZKSVp9Z00rT8wgpEI3rRMFpBsIcGV/img.jpg?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=Tr3WoWE6YTOgkiCGxDLw%2BLy0QRk%3D" srcset="https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FbfhBrt%2FdJMcabGlgIV%2FAAAAAAAAAAAAAAAAAAAAAG-__ETeEogn4psZKSVp9Z00rT8wgpEI3rRMFpBsIcGV%2Fimg.jpg%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1796050799%26allow_ip%3D%26allow_referer%3D%26signature%3DTr3WoWE6YTOgkiCGxDLw%252BLy0QRk%253D" onerror="this.onerror=null; this.src='//t1.daumcdn.net/tistory_admin/static/images/no-image-v1.png'; this.srcset='//t1.daumcdn.net/tistory_admin/static/images/no-image-v1.png';" loading="lazy" width="420" height="800" data-filename="aurum41guide_oldiecola_11_pado_drawing.jpg" data-origin-width="800" data-origin-height="800"/></span></figure>
+</div>
+</div>
+<blockquote class="ag-wq" data-ke-style="style1"><b>"거장의 파도를 무의식으로 흡수해 내 시선으로 다시 그린 본능."</b> 바다를 옷처럼 입어 본 기쁨을 캔버스로 옮긴, 이 연작의 시작점입니다. 여섯 점 중 가장 가볍고 시원합니다.</blockquote>
+<p class="ag-capc" data-ke-size="size16">유화&middot;캔버스 &middot; 116.8&times;91cm</p>
+<p class="ag-capc" data-ke-size="size16">「파도」 한 잔과 작가의 드로잉. 잔 테두리의 하얀 결이 파도의 포말입니다.</p>
+<div class="ag-vid">
+<p style="text-align: center;" data-ke-size="size16"><a style="display: inline-block; padding: 10px 18px; border-radius: 999px; background: #ffffff; color: #1f2a44; font-weight: bold; font-size: 14px; border: 1.5px solid #1f2a44; text-decoration: none;" href="https://youtu.be/Q1gMDlT4ZEY" target="_blank" rel="noopener">▶ 작가 해설 영상</a></p>
+</div>
+</section>
+<section class="ag-work ag-duo ag-r">
+<div class="ag-workh"><span class="no">05</span>
+<section class="ag-h3" role="heading" aria-level="3">청파도</section>
+<small>AZURE WAVE</small></div>
+<div class="ag-duog">
+<div class="ag-art"><figure class="imageblock alignCenter" data-ke-mobileStyle="widthOrigin" data-filename="aurum41guide_oldiecola_12_cheongpado.jpg" data-origin-width="825" data-origin-height="1100"><span data-url="https://blog.kakaocdn.net/dna/bKIzYT/dJMcajqOtPd/AAAAAAAAAAAAAAAAAAAAANsjjXjwSXghgUJT6D4Q59WxbSflaKgFip-EFYQS9X7a/img.jpg?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=umq7k04bZ71RE38C4hDFDQqAedo%3D" data-phocus="https://blog.kakaocdn.net/dna/bKIzYT/dJMcajqOtPd/AAAAAAAAAAAAAAAAAAAAANsjjXjwSXghgUJT6D4Q59WxbSflaKgFip-EFYQS9X7a/img.jpg?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=umq7k04bZ71RE38C4hDFDQqAedo%3D"><img src="https://blog.kakaocdn.net/dna/bKIzYT/dJMcajqOtPd/AAAAAAAAAAAAAAAAAAAAANsjjXjwSXghgUJT6D4Q59WxbSflaKgFip-EFYQS9X7a/img.jpg?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=umq7k04bZ71RE38C4hDFDQqAedo%3D" srcset="https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FbKIzYT%2FdJMcajqOtPd%2FAAAAAAAAAAAAAAAAAAAAANsjjXjwSXghgUJT6D4Q59WxbSflaKgFip-EFYQS9X7a%2Fimg.jpg%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1796050799%26allow_ip%3D%26allow_referer%3D%26signature%3Dumq7k04bZ71RE38C4hDFDQqAedo%253D" onerror="this.onerror=null; this.src='//t1.daumcdn.net/tistory_admin/static/images/no-image-v1.png'; this.srcset='//t1.daumcdn.net/tistory_admin/static/images/no-image-v1.png';" loading="lazy" width="825" height="1100" data-filename="aurum41guide_oldiecola_12_cheongpado.jpg" data-origin-width="825" data-origin-height="1100"/></span></figure>
+</div>
+<div class="ag-pairw"><figure class="imageblock alignCenter" data-ke-mobileStyle="widthOrigin" data-filename="aurum41guide_oldiecola_13_cheong_drink.jpg" data-origin-width="706" data-origin-height="1200"><span data-url="https://blog.kakaocdn.net/dna/LhpMh/dJMcajqOtPf/AAAAAAAAAAAAAAAAAAAAAOemyYv0a7JZxqHfabfnJbSHVMGO29tMHXrDZQD9ystf/img.jpg?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=wV9qqACPndgHJDEXW4omeAcgibY%3D" data-phocus="https://blog.kakaocdn.net/dna/LhpMh/dJMcajqOtPf/AAAAAAAAAAAAAAAAAAAAAOemyYv0a7JZxqHfabfnJbSHVMGO29tMHXrDZQD9ystf/img.jpg?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=wV9qqACPndgHJDEXW4omeAcgibY%3D"><img src="https://blog.kakaocdn.net/dna/LhpMh/dJMcajqOtPf/AAAAAAAAAAAAAAAAAAAAAOemyYv0a7JZxqHfabfnJbSHVMGO29tMHXrDZQD9ystf/img.jpg?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=wV9qqACPndgHJDEXW4omeAcgibY%3D" srcset="https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FLhpMh%2FdJMcajqOtPf%2FAAAAAAAAAAAAAAAAAAAAAOemyYv0a7JZxqHfabfnJbSHVMGO29tMHXrDZQD9ystf%2Fimg.jpg%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1796050799%26allow_ip%3D%26allow_referer%3D%26signature%3DwV9qqACPndgHJDEXW4omeAcgibY%253D" onerror="this.onerror=null; this.src='//t1.daumcdn.net/tistory_admin/static/images/no-image-v1.png'; this.srcset='//t1.daumcdn.net/tistory_admin/static/images/no-image-v1.png';" loading="lazy" width="420" height="1200" data-filename="aurum41guide_oldiecola_13_cheong_drink.jpg" data-origin-width="706" data-origin-height="1200"/></span></figure>
+<figure class="imageblock alignCenter" data-ke-mobileStyle="widthOrigin" data-filename="aurum41guide_oldiecola_14_cheong_drawing.jpg" data-origin-width="800" data-origin-height="800"><span data-url="https://blog.kakaocdn.net/dna/Aqx3M/dJMcabGlgIW/AAAAAAAAAAAAAAAAAAAAAJvE5f0BqdEjt5M5CEaq3jgq26H8hj1gmYVYd0PQTGGs/img.jpg?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=MaIe2ISAMrhanwrrgN3MZGpmQz0%3D" data-phocus="https://blog.kakaocdn.net/dna/Aqx3M/dJMcabGlgIW/AAAAAAAAAAAAAAAAAAAAAJvE5f0BqdEjt5M5CEaq3jgq26H8hj1gmYVYd0PQTGGs/img.jpg?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=MaIe2ISAMrhanwrrgN3MZGpmQz0%3D"><img src="https://blog.kakaocdn.net/dna/Aqx3M/dJMcabGlgIW/AAAAAAAAAAAAAAAAAAAAAJvE5f0BqdEjt5M5CEaq3jgq26H8hj1gmYVYd0PQTGGs/img.jpg?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=MaIe2ISAMrhanwrrgN3MZGpmQz0%3D" srcset="https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FAqx3M%2FdJMcabGlgIW%2FAAAAAAAAAAAAAAAAAAAAAJvE5f0BqdEjt5M5CEaq3jgq26H8hj1gmYVYd0PQTGGs%2Fimg.jpg%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1796050799%26allow_ip%3D%26allow_referer%3D%26signature%3DMaIe2ISAMrhanwrrgN3MZGpmQz0%253D" onerror="this.onerror=null; this.src='//t1.daumcdn.net/tistory_admin/static/images/no-image-v1.png'; this.srcset='//t1.daumcdn.net/tistory_admin/static/images/no-image-v1.png';" loading="lazy" width="420" height="800" data-filename="aurum41guide_oldiecola_14_cheong_drawing.jpg" data-origin-width="800" data-origin-height="800"/></span></figure>
+</div>
+</div>
+<blockquote class="ag-wq" data-ke-style="style1"><b>"캔버스의 틀을 찢고 나와 일상을 침범하는 푸른 파도."</b> 실제 청자켓을 캔버스에 붙이고 데님 염색의 결을 그림으로 이어 그렸습니다. 액자 밖으로 넘쳐 나온 포말이 핵심입니다.</blockquote>
+<p class="ag-capc" data-ke-size="size16">데님&middot;유화&middot;캔버스 &middot; 116.8&times;91&times;4cm</p>
+<p class="ag-capc" data-ke-size="size16">「청파도」 한 잔과 작가의 드로잉</p>
+<div class="ag-vid">
+<p style="text-align: center;" data-ke-size="size16"><a style="display: inline-block; padding: 10px 18px; border-radius: 999px; background: #ffffff; color: #1f2a44; font-weight: bold; font-size: 14px; border: 1.5px solid #1f2a44; text-decoration: none;" href="https://youtu.be/2iz5fPK8Rz4" target="_blank" rel="noopener">▶ 작가 해설 영상</a></p>
+</div>
+</section>
+</section>
+<section class="ag-dusk">
+<section class="ag-duskl">해가 지면, 마지막 한 점</section>
+</section>
+<section class="ag-night">
+<section class="ag-night"><header class="ag-chap">
+<section class="ag-cap">
+<section class="ag-capn ag-ic ag-ic-moon" aria-hidden="true">&nbsp;</section>
+</section>
+<span style="color: #d9a92e;" class="ag-kicker">★ 작가 추천 &middot; 알코올 BEST</span>
+<section class="ag-h2" role="heading" aria-level="2">밤바다, 달빛 파도, 달빛</section>
+</header>
+<section class="ag-work ag-duo ag-l">
+<div class="ag-workh"><span class="no">06</span>
+<section class="ag-h3" role="heading" aria-level="3">밤바다, 달빛 파도, 달빛</section>
+<small>NIGHT SEA, MOONLIGHT</small></div>
+<div class="ag-duog">
+<div class="ag-art"><figure class="imageblock alignCenter" data-ke-mobileStyle="widthOrigin" data-filename="aurum41guide_oldiecola_15_bambada.jpg" data-origin-width="946" data-origin-height="1100"><span data-url="https://blog.kakaocdn.net/dna/duWqqD/dJMcajqOtPh/AAAAAAAAAAAAAAAAAAAAACtFmp0p81JbBKQoIQnrUw_W6rcQYSh9C-7twz-R7o81/img.jpg?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=hDUmHek7IBwnmP3mcENHo%2FztQfg%3D" data-phocus="https://blog.kakaocdn.net/dna/duWqqD/dJMcajqOtPh/AAAAAAAAAAAAAAAAAAAAACtFmp0p81JbBKQoIQnrUw_W6rcQYSh9C-7twz-R7o81/img.jpg?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=hDUmHek7IBwnmP3mcENHo%2FztQfg%3D"><img src="https://blog.kakaocdn.net/dna/duWqqD/dJMcajqOtPh/AAAAAAAAAAAAAAAAAAAAACtFmp0p81JbBKQoIQnrUw_W6rcQYSh9C-7twz-R7o81/img.jpg?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=hDUmHek7IBwnmP3mcENHo%2FztQfg%3D" srcset="https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FduWqqD%2FdJMcajqOtPh%2FAAAAAAAAAAAAAAAAAAAAACtFmp0p81JbBKQoIQnrUw_W6rcQYSh9C-7twz-R7o81%2Fimg.jpg%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1796050799%26allow_ip%3D%26allow_referer%3D%26signature%3DhDUmHek7IBwnmP3mcENHo%252FztQfg%253D" onerror="this.onerror=null; this.src='//t1.daumcdn.net/tistory_admin/static/images/no-image-v1.png'; this.srcset='//t1.daumcdn.net/tistory_admin/static/images/no-image-v1.png';" loading="lazy" width="946" height="1100" data-filename="aurum41guide_oldiecola_15_bambada.jpg" data-origin-width="946" data-origin-height="1100"/></span></figure>
+</div>
+<div class="ag-pairw"><figure class="imageblock alignCenter" data-ke-mobileStyle="widthOrigin" data-filename="aurum41guide_oldiecola_16_bam_glass.jpg" data-origin-width="1155" data-origin-height="1200"><span data-url="https://blog.kakaocdn.net/dna/wus5p/dJMcaam503a/AAAAAAAAAAAAAAAAAAAAAMkNABk8kbfElf6xjhHhc4O58ee0ySn0_9ehynclI2_5/img.jpg?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=LZqFEQLFyO7KuCeuiyUZQ6KmVqY%3D" data-phocus="https://blog.kakaocdn.net/dna/wus5p/dJMcaam503a/AAAAAAAAAAAAAAAAAAAAAMkNABk8kbfElf6xjhHhc4O58ee0ySn0_9ehynclI2_5/img.jpg?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=LZqFEQLFyO7KuCeuiyUZQ6KmVqY%3D"><img src="https://blog.kakaocdn.net/dna/wus5p/dJMcaam503a/AAAAAAAAAAAAAAAAAAAAAMkNABk8kbfElf6xjhHhc4O58ee0ySn0_9ehynclI2_5/img.jpg?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=LZqFEQLFyO7KuCeuiyUZQ6KmVqY%3D" srcset="https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2Fwus5p%2FdJMcaam503a%2FAAAAAAAAAAAAAAAAAAAAAMkNABk8kbfElf6xjhHhc4O58ee0ySn0_9ehynclI2_5%2Fimg.jpg%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1796050799%26allow_ip%3D%26allow_referer%3D%26signature%3DLZqFEQLFyO7KuCeuiyUZQ6KmVqY%253D" onerror="this.onerror=null; this.src='//t1.daumcdn.net/tistory_admin/static/images/no-image-v1.png'; this.srcset='//t1.daumcdn.net/tistory_admin/static/images/no-image-v1.png';" loading="lazy" width="420" height="1200" data-filename="aurum41guide_oldiecola_16_bam_glass.jpg" data-origin-width="1155" data-origin-height="1200"/></span></figure>
+<figure class="imageblock alignCenter" data-ke-mobileStyle="widthOrigin" data-filename="aurum41guide_oldiecola_17_bam_drawing.jpg" data-origin-width="1200" data-origin-height="1200"><span data-url="https://blog.kakaocdn.net/dna/bltmga/dJMcaa1PH6B/AAAAAAAAAAAAAAAAAAAAAGTDE98lR9havsOXkRtMxoCMyRoJ_ZhTBafnSdH1KIp1/img.jpg?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=UODPiWSZgMqpBbRcVl386tdKIkw%3D" data-phocus="https://blog.kakaocdn.net/dna/bltmga/dJMcaa1PH6B/AAAAAAAAAAAAAAAAAAAAAGTDE98lR9havsOXkRtMxoCMyRoJ_ZhTBafnSdH1KIp1/img.jpg?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=UODPiWSZgMqpBbRcVl386tdKIkw%3D"><img src="https://blog.kakaocdn.net/dna/bltmga/dJMcaa1PH6B/AAAAAAAAAAAAAAAAAAAAAGTDE98lR9havsOXkRtMxoCMyRoJ_ZhTBafnSdH1KIp1/img.jpg?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=UODPiWSZgMqpBbRcVl386tdKIkw%3D" srcset="https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2Fbltmga%2FdJMcaa1PH6B%2FAAAAAAAAAAAAAAAAAAAAAGTDE98lR9havsOXkRtMxoCMyRoJ_ZhTBafnSdH1KIp1%2Fimg.jpg%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1796050799%26allow_ip%3D%26allow_referer%3D%26signature%3DUODPiWSZgMqpBbRcVl386tdKIkw%253D" onerror="this.onerror=null; this.src='//t1.daumcdn.net/tistory_admin/static/images/no-image-v1.png'; this.srcset='//t1.daumcdn.net/tistory_admin/static/images/no-image-v1.png';" loading="lazy" width="420" height="1200" data-filename="aurum41guide_oldiecola_17_bam_drawing.jpg" data-origin-width="1200" data-origin-height="1200"/></span></figure>
+</div>
+</div>
+<blockquote class="ag-wq" data-ke-style="style1"><b>"어둠 속에서도 파도에 삼켜지지 않는 빛."</b> 유화를 덧칠하고 긁어내기를 반복해 밤바다 수면 위 달빛을 냈습니다. 가까이 가면 긁힌 자국마다 빛이 걸려 있습니다.</blockquote>
+<p class="ag-capc" data-ke-size="size16">유화&middot;캔버스 &middot; 116.8&times;91cm</p>
+<p class="ag-capc" data-ke-size="size16">밤바다 앞에서 한 잔, 그리고 작가가 그린 「밤바다」 잔</p>
+</section>
+</section>
+</section>
+<style>#agcpt .bam-intro,.bam-intro{display:flex!important;align-items:center;gap:16px;max-width:560px;margin:28px 0 8px!important;padding:14px 0!important;border:0!important;background:#FDFBF7!important;border-radius:12px!important;padding:16px 20px!important;box-shadow:2px 3px 8px rgba(0,0,0,.18)!important}figure[data-filename$="_drawing.jpg"] img,figure[data-filename$="_04_padokot.jpg"] img,figure[data-filename$="_06_pinkkot.jpg"] img,figure[data-filename$="_08_closet.jpg"] img,figure[data-filename$="_09_pado.jpg"] img,figure[data-filename$="_12_cheongpado.jpg"] img,figure[data-filename$="_15_bambada.jpg"] img{box-sizing:border-box!important;padding:14px!important;background:#F4EFE4!important;border:7px solid #7A5535!important;outline:1px solid #4E341F!important;box-shadow:3px 5px 10px rgba(0,0,0,.22)!important;max-width:100%!important;height:auto!important}@media (max-width:600px){figure[data-filename$="_drawing.jpg"] img,figure[data-filename$="_04_padokot.jpg"] img,figure[data-filename$="_06_pinkkot.jpg"] img,figure[data-filename$="_08_closet.jpg"] img,figure[data-filename$="_09_pado.jpg"] img,figure[data-filename$="_12_cheongpado.jpg"] img,figure[data-filename$="_15_bambada.jpg"] img{padding:8px!important;border-width:5px!important}}.bam-intro .bam-ch{flex:none;display:block;width:72px;height:76px;background:url(https://41aurum.github.io/blog/capetown/mag2/bam_p_lean.png?v=1) center/contain no-repeat;font-size:0!important;line-height:0!important;overflow:hidden}.bam-intro p{margin:0!important;font-size:16px!important;line-height:1.6!important;color:#13314A!important;text-align:left!important}.bam-intro p b{display:block;font-size:14px!important;color:#0E8A97!important;letter-spacing:.06em;margin-bottom:2px}</style>
+<section id="c3" class="ag-night">
+<section class="ag-work ag-duo ag-l">
+<div class="bam-intro"><span class="bam-ch">&nbsp;</span>
+<p data-ke-size="size16"><b>밤바다</b>이 그림에서 태어난 물방울 캐릭터, 밤바다예요. 앞으로 아우름41 가이드의 다른 글에서도 가끔 한마디씩 거들 거예요.</p>
+</div>
+<div class="ag-vid">
+<p style="text-align: center;" data-ke-size="size16"><a style="display: inline-block; padding: 10px 18px; border-radius: 999px; background: #ffffff; color: #1f2a44; font-weight: bold; font-size: 14px; border: 1.5px solid #1f2a44; text-decoration: none;" href="https://youtu.be/D6fcX1dFh5Y" target="_blank" rel="noopener">▶ 작가 해설 영상</a></p>
+</div>
+</section>
+</section>
+<section id="c4"><header class="ag-chap">
+<section class="ag-cap">
+<section class="ag-capn ag-ic ag-ic-phones" aria-hidden="true">&nbsp;</section>
+</section>
+<span class="ag-kicker">아우름 도슨트</span>
+<section class="ag-h2" role="heading" aria-level="2">헤드폰을 쓰면 그림이 먼저 말을 겁니다</section>
+</header>
+<div class="ag-tail"><figure class="imageblock alignCenter" data-ke-mobileStyle="widthOrigin" data-filename="aurum41guide_oldiecola_18_docent.jpg" data-origin-width="1400" data-origin-height="946"><span data-url="https://blog.kakaocdn.net/dna/RqyIY/dJMcaam503c/AAAAAAAAAAAAAAAAAAAAAAP6nKS0qZX2T3odtDdDGkUC4Ra-Jf6fOzi-C6OELNjA/img.jpg?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=EPsgTN5tiFEMX9Xyn0gWmpMloTw%3D" data-phocus="https://blog.kakaocdn.net/dna/RqyIY/dJMcaam503c/AAAAAAAAAAAAAAAAAAAAAAP6nKS0qZX2T3odtDdDGkUC4Ra-Jf6fOzi-C6OELNjA/img.jpg?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=EPsgTN5tiFEMX9Xyn0gWmpMloTw%3D"><img src="https://blog.kakaocdn.net/dna/RqyIY/dJMcaam503c/AAAAAAAAAAAAAAAAAAAAAAP6nKS0qZX2T3odtDdDGkUC4Ra-Jf6fOzi-C6OELNjA/img.jpg?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=EPsgTN5tiFEMX9Xyn0gWmpMloTw%3D" srcset="https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FRqyIY%2FdJMcaam503c%2FAAAAAAAAAAAAAAAAAAAAAAP6nKS0qZX2T3odtDdDGkUC4Ra-Jf6fOzi-C6OELNjA%2Fimg.jpg%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1796050799%26allow_ip%3D%26allow_referer%3D%26signature%3DEPsgTN5tiFEMX9Xyn0gWmpMloTw%253D" onerror="this.onerror=null; this.src='//t1.daumcdn.net/tistory_admin/static/images/no-image-v1.png'; this.srcset='//t1.daumcdn.net/tistory_admin/static/images/no-image-v1.png';" loading="lazy" width="1400" height="946" data-filename="aurum41guide_oldiecola_18_docent.jpg" data-origin-width="1400" data-origin-height="946"/></span></figure>
+
+<p data-ke-size="size16">벽에 붙은 QR을 찍고, 스탠드에 걸린 헤드폰을 쓰면 작가가 직접 녹음한 작품 해설이 나옵니다. 한 잔 마시는 동안 한 작품. 기차 시간까지 몇 작품 들을 수 있는지 세어 보는 것도 이 전시의 재미입니다.</p>
+<div style="margin: 20px 0; padding: 16px 18px; border-left: 4px solid #b08d57; background: #fbf8f2; font-size: 15px; line-height: 1.85; color: #4a4036;">
+<p style="margin: 0 0 6px;" data-ke-size="size16"><b>자리가 없거나, 기차가 먼저 온다면</b></p>
+<p style="margin: 0 0 10px;" data-ke-size="size16">콜라 한 잔이면 충분합니다. 작품 사진을 찍고, 작품 옆 <b>도슨트 QR(아우름 유튜브)</b>을 찍어 두세요. 감상은 기차 안에서, 이동하는 길에 <b>내 이어폰으로</b> 이어 가면 됩니다. 그림은 벽에 두고, 해설은 주머니에 넣어 가는 셈입니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p class="ag-steps" style="margin: 0 0 12px;" data-ke-size="size16"><b>먼저</b>콜라 한 잔 주문<br /><b>다음</b>작품 사진 + 도슨트 QR 찍기<br /><b>그다음</b>아우름 유튜브 구독<br /><b>마지막</b>기차에서 내 이어폰으로 감상</p>
+<p data-ke-size="size16">기차 안에서 이어 들을 거라면 소음을 줄여 주는 이어폰이 편합니다. 바퀴 소리는 빼고 작가 목소리만 남습니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<p style="margin: 0 0 4px; text-align: center;" data-ke-size="size16"><a style="display: inline-block; padding: 11px 20px; border-radius: 999px; background: #1f2a44; color: #ffffff; font-weight: bold; font-size: 15px; border: 1.5px solid #1f2a44; text-decoration: none;" href="https://www.youtube.com/@aurum41?sub_confirmation=1" target="_blank" rel="noopener">▶ 아우름 도슨트 유튜브 구독하기</a></p>
+<p style="margin: 8px 0 0; color: #7a6a55; font-size: 13px;" data-ke-size="size14">EN &middot; No seat or short on time? Order a cola, snap the artwork and its docent QR, and keep listening on the train with your own earphones.</p>
+</div>
+<div style="margin: 30px 0 20px; padding: 22px 20px; border: 1px solid #e3ddd0; border-radius: 18px; background: #ffffff; text-align: center;">
+<p style="margin: 0 0 6px; font-size: 12px; letter-spacing: .08em; color: #8a7a62;" data-ke-size="size14">ARTIST &middot; 아우름41</p>
+<p style="margin: 0 0 8px; font-size: 19px; font-weight: bold; color: #1f2a44; display: inline-block; padding-left: 38px; background: url('https://41aurum.github.io/blog/capetown/mag2/au_palette.png?v=1') left center / 28px 26px no-repeat;" data-ke-size="size18">작가 양승진</p>
+<p style="margin: 0 0 14px; font-size: 14px; line-height: 1.75; color: #555;" data-ke-size="size14">그림&middot;섬유&middot;영상까지 장르를 가리지 않는 대전 작가. 공간과 용도에 맞춘 기념 작품도 만듭니다.</p>
+<p style="margin: 0;" data-ke-size="size16"><a style="display: inline-block; margin: 4px; padding: 11px 20px; border-radius: 999px; background: #1f2a44; color: #ffffff; font-weight: bold; font-size: 15px; text-decoration: none;" href="https://www.instagram.com/aurum_41/" target="_blank" rel="noopener">작품 의뢰 &middot; 인스타그램 DM</a><a style="display: inline-block; margin: 4px; padding: 11px 20px; border-radius: 999px; background: #ffffff; color: #1f2a44; font-weight: bold; font-size: 15px; border: 1.5px solid #1f2a44; text-decoration: none;" href="https://aurum41.tistory.com/1" target="_blank" rel="noopener">남도 여행 편 보러 가기 &rarr;</a></p>
+</div>
+<p data-ke-size="size16">대전역 근처에서 기차 기다리며 들르기 좋은 곳, 여러분만 아는 데가 있다면 댓글로 알려 주세요. 다음 대전 편에 아우름 이름 걸고 다녀오겠습니다.</p>
+<p class="pg-note" style="font-size: 12.5px; line-height: 1.6; color: #6b6e68; border-top: 1px solid #e4e5e0; padding: 10px 2px 4px; margin: 24px 0 0;" data-ke-size="size14">알코올 페어링은 성인만 주문할 수 있고, 같은 이름의 논알코올 페어링(10,000원)이 있습니다. 지나친 음주는 건강을 해칩니다. 전시 작품 사진과 드로잉의 저작권은 작가 양승진에게 있습니다.</p>
+<p style="font-weight: bold; color: #333;" data-ke-size="size18"><b>이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 숙소 버튼은 여기어때 제휴 링크로, 예약하시면 아우름41이 수수료를 받습니다.</b></p>
+<p class="au-meta" style="display: none;" data-ke-size="size14">type=C+B;cover=https://tistory1.daumcdn.net/tistory/9100590/skin/images/e45_cover_v3.jpg;pos=72% 50%;posm=84% 50%</p>
+</div>
+</section>
+</div>
+<script>(function(){var pg=document.getElementById("agpg"),ids=["c0","c1","c2","c3","c4"],as=document.querySelectorAll("#agtoc button");for(var k=0;k<as.length;k++)as[k].onclick=function(){var e=document.getElementById(this.getAttribute("data-t"));if(e)e.scrollIntoView({behavior:"smooth"})};function u(){var h=document.documentElement,y=h.scrollTop||document.body.scrollTop;if(pg)pg.style.width=(y/(h.scrollHeight-h.clientHeight)*100)+"%";var cur=0;ids.forEach(function(id,i){var e=document.getElementById(id);if(e&&e.getBoundingClientRect().top<innerHeight*.4)cur=i});for(var i=0;i<as.length;i++)as[i].className=i==cur?"on":""}addEventListener("scroll",u,{passive:true});u()})()</script>
+<div>&nbsp;</div>
+<div>
+<style id="aufr5">/* 아우름 액자 v3.4 (26-11-26 19:45 대표님 판정 + 총괄 검수) — 드로잉 6점 = 검정 테, 유화 6점 = 오크 테, 이너 = 결 없는 흰 매트(#FAFAF7).
+   테 그림자(실물 측정): 위 32%·긴 변 5.9%에서 소멸, 왼 20%·3.8% — 따뜻하게 어두워짐. 오른쪽·아래 없음. 네 변 균일 띠·선 없음.
+   이너 두께: 창 사면(폭 실측 0.35%, 위·왼 = 이너 쪽 0.93→작품 쪽 0.86으로 풀리는 그늘, 아래·오른 = 밝은 흰 면) + 이너(두께 0.45%)가 작품 위·왼에 드리우는 그림자(두께×빛 각도 = 0.9%·0.75%, 붙은 쪽 20%에서 끝 0으로 풀림). */
+html body .ag-c-oldie.ag-c-oldie img[data-filename*="oldiecola_05_padokot_drawing"],
+html body .ag-c-oldie.ag-c-oldie img[data-filename*="oldiecola_07b_pin_drawing"],
+html body .ag-c-oldie.ag-c-oldie img[data-filename*="oldiecola_08b_closet_drawing"],
+html body .ag-c-oldie.ag-c-oldie img[data-filename*="oldiecola_11_pado_drawing"],
+html body .ag-c-oldie.ag-c-oldie img[data-filename*="oldiecola_14_cheong_drawing"],
+html body .ag-c-oldie.ag-c-oldie img[data-filename*="oldiecola_17_bam_drawing"],
+html body .ag-c-oldie.ag-c-oldie img[data-filename*="oldiecola_04_padokot.jpg"],
+html body .ag-c-oldie.ag-c-oldie img[data-filename*="oldiecola_06_pinkkot"],
+html body .ag-c-oldie.ag-c-oldie img[data-filename*="oldiecola_08_closet.jpg"],
+html body .ag-c-oldie.ag-c-oldie img[data-filename*="oldiecola_09_pado.jpg"],
+html body .ag-c-oldie.ag-c-oldie img[data-filename*="oldiecola_12_cheongpado"],
+html body .ag-c-oldie.ag-c-oldie img[data-filename*="oldiecola_15_bambada"]{
+ box-sizing:border-box!important;padding:0!important;background:transparent!important;outline:0!important;border-radius:0!important;
+ border:min(16px,2vw) solid #EFEDE8!important;
+ box-shadow:4px 8px 12px -4px rgba(40,32,26,.34),1px 2px 3px rgba(40,32,26,.22)!important}
+html body .ag-c-oldie.ag-c-oldie img[data-filename*="oldiecola_05_padokot_drawing"],
+html body .ag-c-oldie.ag-c-oldie img[data-filename*="oldiecola_07b_pin_drawing"],
+html body .ag-c-oldie.ag-c-oldie img[data-filename*="oldiecola_08b_closet_drawing"],
+html body .ag-c-oldie.ag-c-oldie img[data-filename*="oldiecola_11_pado_drawing"],
+html body .ag-c-oldie.ag-c-oldie img[data-filename*="oldiecola_14_cheong_drawing"],
+html body .ag-c-oldie.ag-c-oldie img[data-filename*="oldiecola_17_bam_drawing"]{border-image:url(https://41aurum.github.io/blog/frames_v34/afr9v34_black_white_draw.png) 136 / 1 stretch!important}
+html body .ag-c-oldie.ag-c-oldie img[data-filename*="oldiecola_04_padokot.jpg"],
+html body .ag-c-oldie.ag-c-oldie img[data-filename*="oldiecola_06_pinkkot"],
+html body .ag-c-oldie.ag-c-oldie img[data-filename*="oldiecola_08_closet.jpg"],
+html body .ag-c-oldie.ag-c-oldie img[data-filename*="oldiecola_09_pado.jpg"],
+html body .ag-c-oldie.ag-c-oldie img[data-filename*="oldiecola_12_cheongpado"],
+html body .ag-c-oldie.ag-c-oldie img[data-filename*="oldiecola_15_bambada"]{border-image:url(https://41aurum.github.io/blog/frames_v34/afr9v34_oak_white_oil.png) 122 / 1 stretch!important}
+html body .ag-c-oldie.ag-c-oldie img[data-filename*="oldiecola_04_padokot.jpg"]{border-width:min(81px,13.75vw)!important}
+html body .ag-c-oldie.ag-c-oldie img[data-filename*="oldiecola_05_padokot_drawing"]{border-width:min(55px,9.73vw)!important}
+html body .ag-c-oldie.ag-c-oldie img[data-filename*="oldiecola_06_pinkkot"]{border-width:min(59px,6.81vw)!important}
+html body .ag-c-oldie.ag-c-oldie img[data-filename*="oldiecola_07b_pin_drawing"]{border-width:min(35px,6.07vw)!important}
+html body .ag-c-oldie.ag-c-oldie img[data-filename*="oldiecola_08_closet.jpg"]{border-width:min(37px,6.45vw)!important}
+html body .ag-c-oldie.ag-c-oldie img[data-filename*="oldiecola_08b_closet_drawing"]{border-width:min(53px,6.07vw)!important}
+html body .ag-c-oldie.ag-c-oldie img[data-filename*="oldiecola_09_pado.jpg"]{border-width:min(56px,6.48vw)!important}
+html body .ag-c-oldie.ag-c-oldie img[data-filename*="oldiecola_11_pado_drawing"]{border-width:min(35px,6.07vw)!important}
+html body .ag-c-oldie.ag-c-oldie img[data-filename*="oldiecola_12_cheongpado"]{border-width:min(39px,6.81vw)!important}
+html body .ag-c-oldie.ag-c-oldie img[data-filename*="oldiecola_14_cheong_drawing"]{border-width:min(53px,6.07vw)!important}
+html body .ag-c-oldie.ag-c-oldie img[data-filename*="oldiecola_15_bambada"]{border-width:min(53px,5.04vw)!important}
+html body .ag-c-oldie.ag-c-oldie img[data-filename*="oldiecola_17_bam_drawing"]{border-width:min(35px,5.00vw)!important}
+html body .ag-c-oldie.ag-c-oldie figure[data-filename*="oldiecola_04_padokot.jpg"] span,
+html body .ag-c-oldie.ag-c-oldie figure[data-filename*="oldiecola_05_padokot_drawing"] span,
+html body .ag-c-oldie.ag-c-oldie figure[data-filename*="oldiecola_06_pinkkot"] span,
+html body .ag-c-oldie.ag-c-oldie figure[data-filename*="oldiecola_07b_pin_drawing"] span,
+html body .ag-c-oldie.ag-c-oldie figure[data-filename*="oldiecola_08_closet.jpg"] span,
+html body .ag-c-oldie.ag-c-oldie figure[data-filename*="oldiecola_08b_closet_drawing"] span,
+html body .ag-c-oldie.ag-c-oldie figure[data-filename*="oldiecola_09_pado.jpg"] span,
+html body .ag-c-oldie.ag-c-oldie figure[data-filename*="oldiecola_11_pado_drawing"] span,
+html body .ag-c-oldie.ag-c-oldie figure[data-filename*="oldiecola_12_cheongpado"] span,
+html body .ag-c-oldie.ag-c-oldie figure[data-filename*="oldiecola_14_cheong_drawing"] span,
+html body .ag-c-oldie.ag-c-oldie figure[data-filename*="oldiecola_15_bambada"] span,
+html body .ag-c-oldie.ag-c-oldie figure[data-filename*="oldiecola_17_bam_drawing"] span{display:block!important;position:relative!important}
+html body .ag-c-oldie.ag-c-oldie figure[data-filename*="oldiecola_04_padokot.jpg"] span img,
+html body .ag-c-oldie.ag-c-oldie figure[data-filename*="oldiecola_05_padokot_drawing"] span img,
+html body .ag-c-oldie.ag-c-oldie figure[data-filename*="oldiecola_06_pinkkot"] span img,
+html body .ag-c-oldie.ag-c-oldie figure[data-filename*="oldiecola_07b_pin_drawing"] span img,
+html body .ag-c-oldie.ag-c-oldie figure[data-filename*="oldiecola_08_closet.jpg"] span img,
+html body .ag-c-oldie.ag-c-oldie figure[data-filename*="oldiecola_08b_closet_drawing"] span img,
+html body .ag-c-oldie.ag-c-oldie figure[data-filename*="oldiecola_09_pado.jpg"] span img,
+html body .ag-c-oldie.ag-c-oldie figure[data-filename*="oldiecola_11_pado_drawing"] span img,
+html body .ag-c-oldie.ag-c-oldie figure[data-filename*="oldiecola_12_cheongpado"] span img,
+html body .ag-c-oldie.ag-c-oldie figure[data-filename*="oldiecola_14_cheong_drawing"] span img,
+html body .ag-c-oldie.ag-c-oldie figure[data-filename*="oldiecola_15_bambada"] span img,
+html body .ag-c-oldie.ag-c-oldie figure[data-filename*="oldiecola_17_bam_drawing"] span img{display:block!important}
+html body .ag-c-oldie.ag-c-oldie figure[data-filename*="oldiecola_04_padokot.jpg"] span:after,
+html body .ag-c-oldie.ag-c-oldie figure[data-filename*="oldiecola_05_padokot_drawing"] span:after,
+html body .ag-c-oldie.ag-c-oldie figure[data-filename*="oldiecola_06_pinkkot"] span:after,
+html body .ag-c-oldie.ag-c-oldie figure[data-filename*="oldiecola_07b_pin_drawing"] span:after,
+html body .ag-c-oldie.ag-c-oldie figure[data-filename*="oldiecola_08_closet.jpg"] span:after,
+html body .ag-c-oldie.ag-c-oldie figure[data-filename*="oldiecola_08b_closet_drawing"] span:after,
+html body .ag-c-oldie.ag-c-oldie figure[data-filename*="oldiecola_09_pado.jpg"] span:after,
+html body .ag-c-oldie.ag-c-oldie figure[data-filename*="oldiecola_11_pado_drawing"] span:after,
+html body .ag-c-oldie.ag-c-oldie figure[data-filename*="oldiecola_12_cheongpado"] span:after,
+html body .ag-c-oldie.ag-c-oldie figure[data-filename*="oldiecola_14_cheong_drawing"] span:after,
+html body .ag-c-oldie.ag-c-oldie figure[data-filename*="oldiecola_15_bambada"] span:after,
+html body .ag-c-oldie.ag-c-oldie figure[data-filename*="oldiecola_17_bam_drawing"] span::after{content:'';position:absolute;pointer-events:none;background:linear-gradient(to bottom,rgba(74,48,22,.20),rgba(74,48,22,.10) 22%,rgba(74,48,22,.04) 50%,rgba(74,48,22,.012) 75%,rgba(74,48,22,0)) top left no-repeat,linear-gradient(to right,rgba(74,48,22,.15),rgba(74,48,22,.075) 22%,rgba(74,48,22,.03) 50%,rgba(74,48,22,.01) 75%,rgba(74,48,22,0)) top left no-repeat}
+html body .ag-c-oldie.ag-c-oldie figure[data-filename*="oldiecola_04_padokot.jpg"] span::after{top:min(81px,13.75vw);left:min(81px,13.75vw);width:calc(min(844px,100%) - 2*min(81px,13.75vw));bottom:min(81px,13.75vw);background-size:100% 6.3px,5.2px 100%!important}
+html body .ag-c-oldie.ag-c-oldie figure[data-filename*="oldiecola_05_padokot_drawing"] span::after{top:min(55px,9.73vw);left:min(55px,9.73vw);width:calc(min(420px,100%) - 2*min(55px,9.73vw));bottom:min(55px,9.73vw);background-size:100% 3.8px,3.1px 100%!important}
+html body .ag-c-oldie.ag-c-oldie figure[data-filename*="oldiecola_06_pinkkot"] span::after{top:min(59px,6.81vw);left:min(59px,6.81vw);width:calc(min(825px,100%) - 2*min(59px,6.81vw));bottom:min(59px,6.81vw);background-size:100% 4.5px,3.8px 100%!important}
+html body .ag-c-oldie.ag-c-oldie figure[data-filename*="oldiecola_07b_pin_drawing"] span::after{top:min(35px,6.07vw);left:min(35px,6.07vw);width:calc(min(420px,100%) - 2*min(35px,6.07vw));bottom:min(35px,6.07vw);background-size:100% 2.5px,2.0px 100%!important}
+html body .ag-c-oldie.ag-c-oldie figure[data-filename*="oldiecola_08_closet.jpg"] span::after{top:min(37px,6.45vw);left:min(37px,6.45vw);width:calc(min(885px,100%) - 2*min(37px,6.45vw));bottom:min(37px,6.45vw);background-size:100% 2.9px,2.4px 100%!important}
+html body .ag-c-oldie.ag-c-oldie figure[data-filename*="oldiecola_08b_closet_drawing"] span::after{top:min(53px,6.07vw);left:min(53px,6.07vw);width:calc(min(420px,100%) - 2*min(53px,6.07vw));bottom:min(53px,6.07vw);background-size:100% 3.7px,3.1px 100%!important}
+html body .ag-c-oldie.ag-c-oldie figure[data-filename*="oldiecola_09_pado.jpg"] span::after{top:min(56px,6.48vw);left:min(56px,6.48vw);width:calc(min(880px,100%) - 2*min(56px,6.48vw));bottom:min(56px,6.48vw);background-size:100% 4.3px,3.6px 100%!important}
+html body .ag-c-oldie.ag-c-oldie figure[data-filename*="oldiecola_11_pado_drawing"] span::after{top:min(35px,6.07vw);left:min(35px,6.07vw);width:calc(min(420px,100%) - 2*min(35px,6.07vw));bottom:min(35px,6.07vw);background-size:100% 2.5px,2.0px 100%!important}
+html body .ag-c-oldie.ag-c-oldie figure[data-filename*="oldiecola_12_cheongpado"] span::after{top:min(39px,6.81vw);left:min(39px,6.81vw);width:calc(min(825px,100%) - 2*min(39px,6.81vw));bottom:min(39px,6.81vw);background-size:100% 3.0px,2.5px 100%!important}
+html body .ag-c-oldie.ag-c-oldie figure[data-filename*="oldiecola_14_cheong_drawing"] span::after{top:min(53px,6.07vw);left:min(53px,6.07vw);width:calc(min(420px,100%) - 2*min(53px,6.07vw));bottom:min(53px,6.07vw);background-size:100% 3.7px,3.1px 100%!important}
+html body .ag-c-oldie.ag-c-oldie figure[data-filename*="oldiecola_15_bambada"] span::after{top:min(53px,5.04vw);left:min(53px,5.04vw);width:calc(min(946px,100%) - 2*min(53px,5.04vw));bottom:min(53px,5.04vw);background-size:100% 4.1px,3.4px 100%!important}
+html body .ag-c-oldie.ag-c-oldie figure[data-filename*="oldiecola_17_bam_drawing"] span::after{top:min(35px,5.00vw);left:min(35px,5.00vw);width:calc(min(420px,100%) - 2*min(35px,5.00vw));bottom:min(35px,5.00vw);background-size:100% 2.5px,2.0px 100%!important}
+@media (max-width:640px){
+html body .ag-c-oldie.ag-c-oldie img[data-filename*="oldiecola_05_padokot_drawing"],
+html body .ag-c-oldie.ag-c-oldie img[data-filename*="oldiecola_07b_pin_drawing"],
+html body .ag-c-oldie.ag-c-oldie img[data-filename*="oldiecola_08b_closet_drawing"],
+html body .ag-c-oldie.ag-c-oldie img[data-filename*="oldiecola_11_pado_drawing"],
+html body .ag-c-oldie.ag-c-oldie img[data-filename*="oldiecola_14_cheong_drawing"],
+html body .ag-c-oldie.ag-c-oldie img[data-filename*="oldiecola_17_bam_drawing"]{border-image:url(https://41aurum.github.io/blog/frames_v34/afr9v34_black_white_draw_mo.png) 94 / 1 stretch!important}
+html body .ag-c-oldie.ag-c-oldie img[data-filename*="oldiecola_04_padokot.jpg"],
+html body .ag-c-oldie.ag-c-oldie img[data-filename*="oldiecola_06_pinkkot"],
+html body .ag-c-oldie.ag-c-oldie img[data-filename*="oldiecola_08_closet.jpg"],
+html body .ag-c-oldie.ag-c-oldie img[data-filename*="oldiecola_09_pado.jpg"],
+html body .ag-c-oldie.ag-c-oldie img[data-filename*="oldiecola_12_cheongpado"],
+html body .ag-c-oldie.ag-c-oldie img[data-filename*="oldiecola_15_bambada"]{border-image:url(https://41aurum.github.io/blog/frames_v34/afr9v34_oak_white_oil_mo.png) 94 / 1 stretch!important}
+html body .ag-c-oldie.ag-c-oldie img[data-filename*="oldiecola_04_padokot.jpg"]{border-width:10.67vw!important}
+html body .ag-c-oldie.ag-c-oldie img[data-filename*="oldiecola_05_padokot_drawing"]{border-width:6.74vw!important}
+html body .ag-c-oldie.ag-c-oldie img[data-filename*="oldiecola_06_pinkkot"]{border-width:5.28vw!important}
+html body .ag-c-oldie.ag-c-oldie img[data-filename*="oldiecola_07b_pin_drawing"]{border-width:4.20vw!important}
+html body .ag-c-oldie.ag-c-oldie img[data-filename*="oldiecola_08_closet.jpg"]{border-width:5.00vw!important}
+html body .ag-c-oldie.ag-c-oldie img[data-filename*="oldiecola_08b_closet_drawing"]{border-width:4.20vw!important}
+html body .ag-c-oldie.ag-c-oldie img[data-filename*="oldiecola_09_pado.jpg"]{border-width:5.02vw!important}
+html body .ag-c-oldie.ag-c-oldie img[data-filename*="oldiecola_11_pado_drawing"]{border-width:4.20vw!important}
+html body .ag-c-oldie.ag-c-oldie img[data-filename*="oldiecola_12_cheongpado"]{border-width:5.28vw!important}
+html body .ag-c-oldie.ag-c-oldie img[data-filename*="oldiecola_14_cheong_drawing"]{border-width:4.20vw!important}
+html body .ag-c-oldie.ag-c-oldie img[data-filename*="oldiecola_15_bambada"]{border-width:3.91vw!important}
+html body .ag-c-oldie.ag-c-oldie img[data-filename*="oldiecola_17_bam_drawing"]{border-width:3.46vw!important}
+html body .ag-c-oldie.ag-c-oldie figure[data-filename*="oldiecola_04_padokot.jpg"] span::after{top:10.67vw;left:10.67vw;width:calc(min(844px,100%) - 21.33vw);bottom:10.67vw;background-size:100% 4.0px,3.4px 100%!important}
+html body .ag-c-oldie.ag-c-oldie figure[data-filename*="oldiecola_05_padokot_drawing"] span::after{top:6.74vw;left:6.74vw;width:calc(min(420px,100%) - 13.48vw);bottom:6.74vw;background-size:100% 2.6px,2.2px 100%!important}
+html body .ag-c-oldie.ag-c-oldie figure[data-filename*="oldiecola_06_pinkkot"] span::after{top:5.28vw;left:5.28vw;width:calc(min(825px,100%) - 10.57vw);bottom:5.28vw;background-size:100% 2.1px,1.7px 100%!important}
+html body .ag-c-oldie.ag-c-oldie figure[data-filename*="oldiecola_07b_pin_drawing"] span::after{top:4.20vw;left:4.20vw;width:calc(min(420px,100%) - 8.40vw);bottom:4.20vw;background-size:100% 2.0px,1.6px 100%!important}
+html body .ag-c-oldie.ag-c-oldie figure[data-filename*="oldiecola_08_closet.jpg"] span::after{top:5.00vw;left:5.00vw;width:calc(min(885px,100%) - 10.00vw);bottom:5.00vw;background-size:100% 2.0px,1.6px 100%!important}
+html body .ag-c-oldie.ag-c-oldie figure[data-filename*="oldiecola_08b_closet_drawing"] span::after{top:4.20vw;left:4.20vw;width:calc(min(420px,100%) - 8.40vw);bottom:4.20vw;background-size:100% 2.0px,1.6px 100%!important}
+html body .ag-c-oldie.ag-c-oldie figure[data-filename*="oldiecola_09_pado.jpg"] span::after{top:5.02vw;left:5.02vw;width:calc(min(880px,100%) - 10.05vw);bottom:5.02vw;background-size:100% 2.0px,1.6px 100%!important}
+html body .ag-c-oldie.ag-c-oldie figure[data-filename*="oldiecola_11_pado_drawing"] span::after{top:4.20vw;left:4.20vw;width:calc(min(420px,100%) - 8.40vw);bottom:4.20vw;background-size:100% 2.0px,1.6px 100%!important}
+html body .ag-c-oldie.ag-c-oldie figure[data-filename*="oldiecola_12_cheongpado"] span::after{top:5.28vw;left:5.28vw;width:calc(min(825px,100%) - 10.57vw);bottom:5.28vw;background-size:100% 2.1px,1.7px 100%!important}
+html body .ag-c-oldie.ag-c-oldie figure[data-filename*="oldiecola_14_cheong_drawing"] span::after{top:4.20vw;left:4.20vw;width:calc(min(420px,100%) - 8.40vw);bottom:4.20vw;background-size:100% 2.0px,1.6px 100%!important}
+html body .ag-c-oldie.ag-c-oldie figure[data-filename*="oldiecola_15_bambada"] span::after{top:3.91vw;left:3.91vw;width:calc(min(946px,100%) - 7.82vw);bottom:3.91vw;background-size:100% 2.0px,1.6px 100%!important}
+html body .ag-c-oldie.ag-c-oldie figure[data-filename*="oldiecola_17_bam_drawing"] span::after{top:3.46vw;left:3.46vw;width:calc(min(420px,100%) - 6.92vw);bottom:3.46vw;background-size:100% 2.0px,1.6px 100%!important}
+html body .ag-c-oldie.ag-c-oldie img[data-filename*="oldiecola_05_padokot_drawing"],
+html body .ag-c-oldie.ag-c-oldie img[data-filename*="oldiecola_07b_pin_drawing"],
+html body .ag-c-oldie.ag-c-oldie img[data-filename*="oldiecola_08b_closet_drawing"],
+html body .ag-c-oldie.ag-c-oldie img[data-filename*="oldiecola_11_pado_drawing"],
+html body .ag-c-oldie.ag-c-oldie img[data-filename*="oldiecola_14_cheong_drawing"],
+html body .ag-c-oldie.ag-c-oldie img[data-filename*="oldiecola_17_bam_drawing"],
+html body .ag-c-oldie.ag-c-oldie img[data-filename*="oldiecola_04_padokot.jpg"],
+html body .ag-c-oldie.ag-c-oldie img[data-filename*="oldiecola_06_pinkkot"],
+html body .ag-c-oldie.ag-c-oldie img[data-filename*="oldiecola_08_closet.jpg"],
+html body .ag-c-oldie.ag-c-oldie img[data-filename*="oldiecola_09_pado.jpg"],
+html body .ag-c-oldie.ag-c-oldie img[data-filename*="oldiecola_12_cheongpado"],
+html body .ag-c-oldie.ag-c-oldie img[data-filename*="oldiecola_15_bambada"]{box-shadow:2px 4px 7px -3px rgba(40,32,26,.32),1px 1px 2px rgba(40,32,26,.2)!important}}
+</style>
+<style>/*oldibg1130*/
+html:not(#z1):not(#z2):not(#z3):has(.ag-c-oldie),html:not(#z1):not(#z2):not(#z3) body:has(.ag-c-oldie),html:not(#z1):not(#z2):not(#z3) #wrap:has(.ag-c-oldie),html:not(#z1):not(#z2):not(#z3) .wrap-right:has(.ag-c-oldie){background-color:#8C9CB8!important;background-image:url(https://41aurum.github.io/blog/oldi/bg/ob_1440.webp)!important;background-image:image-set(url(https://41aurum.github.io/blog/oldi/bg/ob_1440.webp) 1x,url(https://41aurum.github.io/blog/oldi/bg/ob_2200.webp) 2x)!important;background-size:1314px auto!important;background-repeat:repeat!important;background-position:center top!important}
+@media (max-width:767px){html:not(#z1):not(#z2):not(#z3):has(.ag-c-oldie),html:not(#z1):not(#z2):not(#z3) body:has(.ag-c-oldie),html:not(#z1):not(#z2):not(#z3) #wrap:has(.ag-c-oldie),html:not(#z1):not(#z2):not(#z3) .wrap-right:has(.ag-c-oldie){background-size:1004px auto!important;background-image:url(https://41aurum.github.io/blog/oldi/bg/ob_2200.webp)!important}}
+html:not(#z1):not(#z2):not(#z3) body #container:has(.ag-c-oldie),html:not(#z1):not(#z2):not(#z3) body .main:has(.ag-c-oldie),html:not(#z1):not(#z2):not(#z3) body .area-main:has(.ag-c-oldie),html:not(#z1):not(#z2):not(#z3) body .area-view:has(.ag-c-oldie),html:not(#z1):not(#z2):not(#z3) body .article-view:has(.ag-c-oldie){background:transparent!important}
+html:not(#z1):not(#z2):not(#z3) body .ag-c-oldie.ag-c-oldie.ag-c-oldie{background-color:rgba(255,255,255,.88)!important;background-image:none!important}
+html:not(#z1):not(#z2):not(#z3) body .ag-c-oldie .ag-toc.ag-toc{background:rgba(255,255,255,.88)!important;padding:12px 10px!important;border-radius:6px!important}
+</style>
+<script>/*oldibg1130js*/(function(){function fx(){var a=document.querySelector('.ag-c-oldie');if(a){a.style.setProperty('background-color','rgba(255,255,255,.88)','important');}}fx();document.addEventListener('DOMContentLoaded',fx);window.addEventListener('load',function(){fx();setTimeout(fx,600);setTimeout(fx,2000);});})();</script>
+</div>
